@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Premiery gier</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1.25rem 1rem 3rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; line-height: 1.45; color: #111; background: #fff; }
+    main { max-width: 52rem; margin: 0 auto; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.6rem; font-weight: 600; }
+    .meta { margin: 0 0 1.1rem; color: #444; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+    .filters button { cursor: pointer; font: inherit; font-size: 0.92rem; padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; background: #fff; color: #333; }
+    .filters button[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+    .filters button[aria-pressed="true"] .n { color: #ddd; }
+    .n { color: #666; font-weight: 400; }
+    h2 { margin: 1.75rem 0 0.6rem; font-size: 1.15rem; font-weight: 600; }
+    .note { margin: 0 0 0.75rem; color: #444; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem 0.55rem 0; border-bottom: 1px solid #ddd; }
+    th { font-weight: 600; border-bottom: 1px solid #111; }
+    td.date { white-space: nowrap; }
+    td.title { font-weight: 600; }
+    .badge { display: inline-block; margin-left: 0.35rem; font-size: 0.78rem; font-weight: 400; color: #555; border: 1px solid #ccc; border-radius: 4px; padding: 0 0.3rem; vertical-align: 1px; }
+    a { color: #0645ad; }
+    a:visited { color: #5a2d7a; }
+    footer { margin-top: 2.5rem; color: #444; font-size: 0.9rem; }
+    footer p { margin: 0.4rem 0 0; }
+    @media (max-width: 640px) {
+      thead { display: none; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      tr { padding: 0.85rem 0; border-bottom: 1px solid #ddd; }
+      td { padding: 0.1rem 0; border: 0; }
+      td.date { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Premiery gier</h1>
+    <p class="meta" id="meta">Wczytuję listę premier…</p>
+    <div id="app"></div>
+    <footer>
+      <p>Dane z publicznych kalendarzy: <a href="https://www.gry-online.pl/gry/daty-premier/">GRYOnline.pl</a> (nadchodzące premiery) oraz <a href="https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026">Wikipedii</a> (uzupełnienie ostatnich dwóch tygodni). Lista odświeża się automatycznie co 3 dni.</p>
+      <p>Daty i platformy bywają przesuwane albo podawane w przybliżeniu — przed zakupem sprawdź stronę gry albo sklepu.</p>
+    </footer>
+  </main>
+  <script>
+    const MONTH_PL = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+    const MONTH_NOM = ["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"];
+    const ROMAN = { 1: "I", 2: "II", 3: "III", 4: "IV" };
+    let DATA = null;
+    const state = { platform: "all" };
+
+    function esc(v) {
+      return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function plural(n) {
+      if (n === 1) return "1 premiera";
+      const m10 = n % 10, m100 = n % 100;
+      return n + (m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14) ? " premiery" : " premier");
+    }
+    function fmtDay(iso) {
+      const [y, m, d] = iso.split("-").map(Number);
+      return d + " " + MONTH_PL[m - 1] + " " + y;
+    }
+    function fmtDate(g) {
+      const prec = g.date_precision || "day";
+      if (prec === "day") return fmtDay(g.date);
+      if (prec === "month") {
+        const [y, m] = g.date.split("-").map(Number);
+        return MONTH_NOM[m - 1].toLowerCase() + " " + y;
+      }
+      if (prec === "quarter") {
+        const y = g.date.slice(0, 4), q = Number(g.date.slice(-1));
+        return (ROMAN[q] || q) + " kwartał " + y;
+      }
+      if (prec === "half") {
+        const y = g.date.slice(0, 4), h = Number(g.date.slice(-1));
+        return (ROMAN[h] || h) + " połowa " + y;
+      }
+      return g.date;
+    }
+    function linkLabel(url, source) {
+      if (!url) return "";
+      try {
+        const host = new URL(url).hostname.replace(/^www\./, "");
+        if (host === "gry-online.pl") return "GRYOnline";
+        if (host === "en.wikipedia.org" || host === "pl.wikipedia.org") return "Wikipedia";
+        return host;
+      } catch (e) {
+        return source || "link";
+      }
+    }
+    function groupKey(g) {
+      const prec = g.date_precision || "day";
+      if (prec === "day" || prec === "month") return g.date.slice(0, 7);
+      if (prec === "quarter" || prec === "half" || prec === "year") return "tba";
+      return "tba";
+    }
+    function groupTitle(key) {
+      if (key === "tba") return "Termin niepewny";
+      const [y, m] = key.split("-").map(Number);
+      return MONTH_NOM[m - 1] + " " + y;
+    }
+    function badges(g) {
+      let html = "";
+      if (g.recent) html += "<span class=\"badge\">niedawno</span>";
+      if (g.early_access) html += "<span class=\"badge\">wczesny dostęp</span>";
+      if (g.estimated || (g.date_precision && g.date_precision !== "day")) html += "<span class=\"badge\">data przybliżona</span>";
+      return html;
+    }
+    function row(g) {
+      const platforms = (g.platforms || []).join(", ");
+      const link = g.url
+        ? "<a href=\"" + esc(g.url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(linkLabel(g.url, g.source)) + "</a>"
+        : "";
+      return "<tr>" +
+        "<td class=\"date\">" + esc(fmtDate(g)) + "</td>" +
+        "<td class=\"title\">" + esc(g.title) + badges(g) + "</td>" +
+        "<td>" + esc(platforms) + "</td>" +
+        "<td>" + esc(g.genre || "") + "</td>" +
+        "<td>" + link + "</td>" +
+        "</tr>";
+    }
+    function table(games) {
+      return "<table><thead><tr><th>Data</th><th>Tytuł</th><th>Platformy</th><th>Gatunek</th><th>Link</th></tr></thead><tbody>" +
+        games.map(row).join("") + "</tbody></table>";
+    }
+    function filtered() {
+      const all = DATA.games || [];
+      if (state.platform === "all") return all;
+      return all.filter((g) => (g.platform_ids || []).indexOf(state.platform) !== -1);
+    }
+    function renderList() {
+      const games = filtered();
+      let html = "<div class=\"filters\" role=\"group\" aria-label=\"Platforma\">";
+      const opts = [{ id: "all", name: "Wszystkie" }].concat(DATA.platforms || []);
+      for (const t of opts) {
+        const n = t.id === "all" ? (DATA.games || []).length : (DATA.games || []).filter((g) => (g.platform_ids || []).indexOf(t.id) !== -1).length;
+        html += "<button type=\"button\" data-platform=\"" + t.id + "\" aria-pressed=\"" + (state.platform === t.id) + "\"" + (n ? "" : " disabled") + ">" +
+          esc(t.name) + " <span class=\"n\">" + n + "</span></button>";
+      }
+      html += "</div>";
+      if (DATA.stale) {
+        html += "<p class=\"note\">Część danych pochodzi z poprzedniej aktualizacji — tym razem nie udało się pobrać wszystkich źródeł.</p>";
+      }
+      if (!games.length) {
+        html += "<p>Brak premier w wybranym okresie.</p>";
+      } else {
+        const recent = games.filter((g) => g.recent);
+        const upcoming = games.filter((g) => !g.recent);
+        if (recent.length) {
+          html += "<h2>Ostatnie premiery</h2>";
+          html += table(recent);
+        }
+        let key = null, bucket = [];
+        const flush = () => {
+          if (!bucket.length) return;
+          html += "<h2>" + esc(groupTitle(key)) + "</h2>" + table(bucket);
+          bucket = [];
+        };
+        for (const g of upcoming) {
+          const k = groupKey(g);
+          if (k !== key) { flush(); key = k; }
+          bucket.push(g);
+        }
+        flush();
+      }
+      const panel = document.getElementById("panel");
+      panel.innerHTML = html;
+      panel.querySelectorAll(".filters button").forEach((b) => {
+        b.addEventListener("click", () => {
+          state.platform = b.dataset.platform;
+          if (history.replaceState) history.replaceState(null, "", state.platform === "all" ? location.pathname : "#" + state.platform);
+          renderList();
+        });
+      });
+    }
+    function render(data) {
+      DATA = data;
+      const upd = (data.updated_at || "").slice(0, 10);
+      document.getElementById("meta").textContent =
+        "Ostatnia aktualizacja: " + (upd ? fmtDay(upd) : "nieznana") + " · " + plural(data.count || (data.games || []).length) +
+        (data.date_from && data.date_to ? " · " + fmtDay(data.date_from) + " – " + fmtDay(data.date_to) : "");
+      document.getElementById("app").innerHTML = "<section id=\"panel\"></section>";
+      const want = (location.hash || "").slice(1);
+      const known = (data.platforms || []).some((p) => p.id === want);
+      state.platform = known ? want : "all";
+      renderList();
+    }
+    fetch("data/games.json", { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(render)
+      .catch((err) => {
+        document.getElementById("meta").textContent = "Nie udało się wczytać listy premier.";
+        document.getElementById("app").innerHTML = "<p>Spróbuj odświeżyć stronę. (" + esc(err.message) + ")</p>";
+      });
+  </script>
+</body>
+</html>

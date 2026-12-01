@@ -1,0 +1,5165 @@
+{
+ "updated_at": "2026-12-01T13:13:34+01:00",
+ "date_from": "2026-11-17",
+ "date_to": "2027-05-31",
+ "count": 275,
+ "platforms": [
+  {
+   "id": "pc",
+   "name": "PC"
+  },
+  {
+   "id": "playstation",
+   "name": "PlayStation"
+  },
+  {
+   "id": "xbox",
+   "name": "Xbox"
+  },
+  {
+   "id": "switch",
+   "name": "Switch"
+  }
+ ],
+ "counts_by_platform": {
+  "pc": 198,
+  "playstation": 100,
+  "xbox": 87,
+  "switch": 80
+ },
+ "stale": false,
+ "sources": [
+  {
+   "id": "gry-online",
+   "name": "GRYOnline.pl – kalendarz premier",
+   "ok": true,
+   "updated_at": "2026-12-01T13:13:34+01:00"
+  },
+  {
+   "id": "wikipedia",
+   "name": "Wikipedia – listy premier z danego roku",
+   "ok": true,
+   "updated_at": "2026-12-01T13:13:34+01:00"
+  }
+ ],
+ "games": [
+  {
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Duck Side of the Moon",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "HARMA",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Budowanie talii",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Moonlight Peaks",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "POPUCOM",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Burning Sword: Death Sun",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Evil Origin",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Grand Theft Auto VI",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Reverie in the Moonlight",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Binding of Isaac: Repentance+",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Roguelike",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac:_Repentance%2B",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Volvy's Adventure: Reslimed",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Witch the Showdown",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Budowanie talii",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-22",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Zombie Police: Midsummer Unhappy New Year",
+   "platforms": [
+    "PC",
+    "macOS"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-24",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Everything is Crab",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "Roguelike",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-24",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Gothic 3 Classic",
+   "platforms": [
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Gothic_3",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-25",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "KuloNiku: Bowl Up!",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-25",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Mercenaries Grace: Black Feather and the Golden Right Arm",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Mercenaries_Saga_Chronicles",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Appulse",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Pinball",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Azur Promilia (AS)",
+   "platforms": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Azur_Lane",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Expelled from Paradise: The Stellar Angel",
+   "platforms": [
+    "PC",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "switch"
+   ],
+   "genre": "Powieść wizualna",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Expelled_from_Paradise",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Hello Kitty and Friends: Freeze Tag Party",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Hello_Kitty_and_Friends:_Freeze_Tag_Party",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Machine Party",
+   "platforms": [
+    "PS5",
+    "XSX",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Towarzyskie",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Station to Station",
+   "platforms": [
+    "PS5",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Spectrum Retreat Redux",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-27",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "GRIME II",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-27",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "MR. ELEVATOR",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-29",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Senran Kagura: Shinovi NEXUS",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Senran_Kagura#Senran_Kagura:_Shinovi_NEXUS",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "GrimKeep",
+   "platforms": [
+    "PC",
+    "PS5",
+    "macOS"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "Budowanie talii",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Hakoniwa Electric",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Book Nook",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/book-nook/z7759b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Cloudberry Kingdom",
+   "platforms": [
+    "XSX"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/cloudberry-kingdom/z63210",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Cranked",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Sportowe",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/cranked/za759e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Crymelight",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/crymelight/z6759a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dune: Awakening - Blood and Ice",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dune-awakening-blood-and-ice/z07513",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "DungeonBox",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dungeonbox/z9759d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Hela: Of Mice & Magic",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/hela-of-mice-magic/z073f0",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Kingdom: Two Crowns - Pharaoh Lands",
+   "platforms": [
+    "PC",
+    "PS4",
+    "XONE",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/kingdom-two-crowns-pharaoh-lands/z47571",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Eternal Castle [Remastered]",
+   "platforms": [
+    "XSX",
+    "XONE"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-eternal-castle-remastered/z45681",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Apple Crumble",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/apple-crumble/zd75a0",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Barotrauma: Home & Harbor Expansion",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/barotrauma-home-harbor-expansion/z57590",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Blind Descent",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/blind-descent/z96e8f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Cities: Skylines II - Park Adventures",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/cities-skylines-ii-park-adventures/z6745f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Fantasy Blacksmith Simulator",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/fantasy-blacksmith-simulator/z97594",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "inZOI: Spotlight",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/inzoi-spotlight/z675a9",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Ascent",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/ascent/z25b7d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Ascent: Cyber Heist",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-ascent-cyber-heist/z763f8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Great Villainess: Strategy of Lily",
+   "platforms": [
+    "PS5",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-great-villainess-strategy-of-lily/z86e7f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Aeterna Lucis",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/aeterna-lucis/z6686b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Cronos: Lazarus",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/cronos-lazarus/zd731b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Debauchery & Magic",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/debauchery-magic/zf75ab",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dinghai: The Ocean Pillar",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dinghai-the-ocean-pillar/zb759f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dragon Quest Monsters: The Withered World",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dragon-quest-monsters-the-withered-world/z77592",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dumpster Gang",
+   "platforms": [
+    "PC",
+    "XSX",
+    "XONE"
+   ],
+   "platform_ids": [
+    "pc",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dumpster-gang/z67591",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Edge of Memories",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/edge-of-memories/z66c8e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Eriksholm: The Stolen Dream",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/eriksholm-the-stolen-dream/zd6a33",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "FreeStyle Football 2",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Sportowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/freestyle-football-2/z87593",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Hunger",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/hunger/z57572",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Lost Key: The Path of Illumination",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/lost-key-the-path-of-illumination/zf75a2",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Rayman Legends Retold",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/rayman-legends-retold/za7300",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Rayman Origins: Enhanced Edition",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/rayman-origins-enhanced-edition/ze7304",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Space Mechanic Simulator",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/space-mechanic-simulator/z74df9",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Outer Worlds 2: Side Effects Guaranteed",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-outer-worlds-2-side-effects-guaranteed/z47562",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Thief: The Dark Project Remastered",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/thief-the-dark-project-remastered/zd732a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Thysiastery",
+   "platforms": [
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/thysiastery/zd71d1",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Waltz and Jam",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/waltz-and-jam/ze75a1",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Warhammer 40,000: Dawn of War 4",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/warhammer-40000-dawn-of-war-4/z76ef6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Xenoblade Chronicles 3",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/xenoblade-chronicles-3/za620b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Zero Hour",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/zero-hour/z15ca8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "AetherCycle",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/aethercycle/za758f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dirt Town",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dirt-town/ze75aa",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Football Story",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/football-story/z075a3",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Monster Hunter: Wilds",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/monster-hunter-wilds/zb6849",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Petit Planet",
+   "platforms": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/petit-planet/z86f9c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Shunt & Haul: Rail Logistics",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/shunt-haul-rail-logistics/z175a4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-05",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Luma Island",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/luma-island/zf6b3d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-06",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Crimson Banner: War of Liberation",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/crimson-banner-war-of-liberation/z375b5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Coral Island",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/coral-island/z45def",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Fart Together",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/fart-together/z275b4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Mik",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/mik/z475b6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Muri: Wildwoods",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/muri-wildwoods/z575b7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Regreening",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-regreening/z075ac",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Trollheim: Gnomes",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/trollheim-gnomes/z275a5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Ancestors: The Humankind Odyssey",
+   "platforms": [
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/ancestors-the-humankind-odyssey/z74210",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Drunken Goddess Reflux",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/drunken-goddess-reflux/z175ad",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Elements Destiny",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/elements-destiny/z675b8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Guns of Eschaton",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/guns-of-eschaton/z17361",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Jurassic World Evolution 3: Sanctuary Expansion",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/jurassic-world-evolution-3-sanctuary-expansion/z075b2",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Replaced",
+   "platforms": [
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/replaced/z15fbd",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Planet Crafter: Magnetaris",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-planet-crafter-magnetaris/z275ae",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/warhammer-40000-rogue-trader-processional-of-the-damned/z77484",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dispatch",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dispatch/zb6f78",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Riders Republic",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Sportowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/riders-republic/ze5d0e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Surviving Mars: Relaunched - Machine Utopia",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/surviving-mars-relaunched-machine-utopia/z375af",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Theatre of War: Rearmed",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/theatre-of-war-rearmed/z674e6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Wartales: Knights of Fardensa",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/wartales-knights-of-fardensa/z1753b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Wish Upon A Llama",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/wish-upon-a-llama/ze75b0",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "10 Million Pixels",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/10-million-pixels/zb7578",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Attack on Titan 3",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/attack-on-titan-3/z07315",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Citystate Metropolis",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/citystate-metropolis/z46fa7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Meltdown Crew",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/meltdown-crew/z175b3",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Professor Layton and the New World of Steam",
+   "platforms": [
+    "PC",
+    "PS5",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Ravenswatch",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/ravenswatch/z263c6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Stage Tour",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Towarzyskie",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/stage-tour/zf75b1",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-11",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Hollow Knight: Silksong - Sea of Sorrow",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/hollow-knight-silksong-sea-of-sorrow/z375a6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-11",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Path of Exile 2",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/path-of-exile-2/z759d5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dome Keeper",
+   "platforms": [
+    "PS5",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dome-keeper/z3648a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Frostpunk 2: The Surge",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/frostpunk-2-the-surge/z27524",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Tram",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-tram/z7758c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Commandos: Origins",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/commandos-origins/z45ee5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Commandos: Origins - No Man Left Behind",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/commandos-origins-no-man-left-behind/zf7242",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Commandos: Origins - Shadows over Crete",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/commandos-origins-shadows-over-crete/z47049",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Defilade",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/defilade/z97468",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Elements Destiny",
+   "platforms": [
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/elements-destiny/z675b8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "There Are No Ghosts at the Grand",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/there-are-no-ghosts-at-the-grand/z16ef0",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-17",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "NiOh 3: Bloody Insurrection",
+   "platforms": [
+    "PC",
+    "PS5"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/nioh-3-bloody-insurrection/zd7598",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Beautiful Light",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/beautiful-light/z7667d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Salt and Soil",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/salt-and-soil/z17523",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Steel Wolverines: Modern Armored Combat",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/steel-wolverines-modern-armored-combat/z474a8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "The Adventures of Bryan Scott",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-adventures-of-bryan-scott/z167b2",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "UnderMire",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/undermire/z37534",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Wilderdark",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/wilderdark/z974f8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-Q4",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Bellum",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/bellum/zf706b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-Q4",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Fantastic Haven",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/fantastic-haven/zf6a71",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-Q4",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Panzer Strike",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/panzer-strike/z86f39",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-Q4",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Paper Dungeon: Deep Down",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/paper-dungeon-deep-down/z3708d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-Q4",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Warhammer 40,000: Space Marine 2",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/warhammer-40000-space-marine-ii/z66187",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Armatus",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/armatus/z27074",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Emberville",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/emberville/z57158",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-12",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "DeadPoly",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/deadpoly/z574f4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-13",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Guild Wars: Afterlife",
+   "platforms": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/guild-wars-afterlife/z67528",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Ananta",
+   "platforms": [
+    "PC",
+    "PS5",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/ananta/z66790",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Stranger Than Heaven",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/stranger-than-heaven/z26ba9",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "TankRat",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/tankrat/z47418",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Cook, Serve, Delicious: Remustard!",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/cook-serve-delicious-re-mustard/ze670a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Titan Quest 2",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/titan-quest-2/ze604d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-20",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Usual June",
+   "platforms": [
+    "PC",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/usual-june/zc6886",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-21",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "CALX",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/calx/z072eb",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-21",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Wandering Sword",
+   "platforms": [
+    "XSX",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/codename-wandering-sword/ze631d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Everything is Crab",
+   "platforms": [
+    "PS5",
+    "XSX",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/everything-is-crab/z67294",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-26",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Forza Horizon 6",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Wyścigi",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/forza-horizon-6/zb69ff",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-27",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Hollow Home",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/hollow-home/z26741",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Earth Defense Force 6",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/earth-defense-force-6/zb678f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Gal Guardians: Servants of the Dark",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/gal-guardians-servants-of-the-dark/z26cd5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Metroid Ravenous",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/metroid-ravenous/z77448",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "NiOh 3",
+   "platforms": [
+    "XSX"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/nioh-3/z16dfa",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "NiOh 3: Bloody Insurrection",
+   "platforms": [
+    "XSX"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/nioh-3-bloody-insurrection/zd7598",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "NiOh 3: Hell Rising",
+   "platforms": [
+    "XSX"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/nioh-3-hell-rising/z573d7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Tropico 7",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/tropico-7/zc6f00",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Until Dawn 2",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/until-dawn-2/zb7301",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Warhammer 40,000: Dark Heresy",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/warhammer-40000-dark-heresy/ze6dd0",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Witchbrook",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "XONE",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/witchbrook/z151e6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-29",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Rockbeasts",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/rockbeasts/ze6ca4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01-31",
+   "date_precision": "day",
+   "estimated": true,
+   "title": "Space Prison",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/space-prison/z465e4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-01",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Slime Rancher 2",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/slime-rancher-2/z45fb7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Elta: Defy All Gods",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/elta-defy-all-gods/z57419",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Iron Frontier",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/iron-frontier/z17532",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Metro 2039",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/metro-2039/z1725c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Outward 2",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/outward-2/z5693c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-11",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Let's Build a Dungeon",
+   "platforms": [
+    "PC",
+    "XSX",
+    "XONE"
+   ],
+   "platform_ids": [
+    "pc",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/lets-build-a-dungeon/za6aab",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-12",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Tomb Raider: Legacy of Atlantis",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/tomb-raider-legacy-of-atlantis/zc70d1",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-16",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Orc Warchief",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/orc-warchief/za6a1b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Persona 4 Revival",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/persona-4-revival/zf6e22",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-23",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Fable",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/fable-4/z85c79",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-23",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Final Fantasy XIV: Evercold",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/final-fantasy-xiv-evercold/z2728a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02-25",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Ys VIII: Lacrimosa of Dana",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/ys-viii-lacrimosa-of-dana/z24b9c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "30 Days on Ship",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/30-days-on-ship/z169a1",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Dungeon & Fighter: Overkill",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dungeon-fighter-overkill/z35f35",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Naraka: Bladepoint",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/naraka-bladepoint/z85a20",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Sacred: Last Pixel of Ancaria",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/sacred-last-pixel-of-ancaria/z36fcd",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-02",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Setting Sun",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/setting-sun/z66079",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-03",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Matcho",
+   "platforms": [
+    "PC",
+    "PS5"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/matcho/z76287",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Trine 6: Together in Time",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/trine-6-together-in-time/z37318",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-04",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Wo Long 2: Wings of Ember",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/wo-long-2/z1731f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-05",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Gundam: Rogue Orbit",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/gundam-rogue-orbit/ze733a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Grave Seasons",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/grave-seasons/z2725d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Shadow of the Road",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/shadow-of-the-road/z36ac9",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Trainwatch",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/trainwatch/zf74c1",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-11",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Phase Zero",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/phase-zero/z36ce5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-11",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Road Kings",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/road-kings/z56ef4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "007: First Light",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/007-first-light/ze5da4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-25",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "ReVamp",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/revamp/z471f6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Forge of the Fae",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/forge-of-the-fae/zc6b2b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Into the Dead: Our Darkest Days",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/into-the-dead-our-darkest-days/zd6502",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "No Rest for the Wicked",
+   "platforms": [
+    "PC",
+    "PS5"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/no-rest-for-the-wicked/z4685a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Quantic River",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/quantic-river/z86828",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "System Says Normal",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/system-says-normal/ze72bc",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "The Time I Have Left",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-time-i-have-left/z66286",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "War Mechanic",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/war-mechanic/zf6b2e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Aloft",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/aloft/z5672f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Broken Sword: The Smoking Mirror - Reforged",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/broken-sword-the-smoking-mirror-reforged/z46fc5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Cairn",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/cairn/ze6a2e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Car Mechanic Simulator 2027",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/car-mechanic-simulator-2027/z27146",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Code of The Savage",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/code-of-the-savage/z074a4",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Company of Heroes: Definitive Edition",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/company-of-heroes-definitive-edition/z27326",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Erosion",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/erosion/z67537",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "False Echo",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/false-echo/ze74c0",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Game of Thrones: War for Westeros",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/game-of-thrones-war-for-westeros/zd6e0b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Gods, Death & Reapers",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/gods-death-reapers/ze6bea",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Gothic 3 Classic",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/gothic-3-classic/z56ec7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Hearts of Iron IV: The Giant Wakes",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/hearts-of-iron-iv-the-giant-wakes/z4756b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Hellcard II",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/hellcard-ii/z67195",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "IndyCar Racing: The Game",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Wyścigi",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/indycar-racing-the-game/zf70ec",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Lost and Found Co.",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/lost-and-found-co/z0714d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Mars Tactics",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/mars-tactics/z268ac",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Metropolis 1998",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/metropolis-1998/z96874",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Nekome: Nazi Hunter",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/nekome-nazi-hunter/z27164",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Never Be Alone",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/never-be-alone/z07243",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Pirates Republic",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/pirates-dynasty/z0650e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Radio Commander: Pacific '41",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/radio-commander-pacific-campaign/zc6877",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Road Truckers: New Beginning",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/road-truckers-new-beginning/ze6ea2",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "RollerCoaster Tycoon: Wonderworks",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/rollercoaster-tycoon-wonderworks/zc740a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "SAW: Genesis",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/saw-genesis/zd7312",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Spyro: A Realm Beyond",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/spyro-a-realm-beyond/z17325",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Starfinder: Afterlight",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/starfinder-afterlight/z46f5c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "The Elder Scrolls: Skyblivion",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-elder-scrolls-skyblivion/z46be7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Unawake",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/unawake/zc6402",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Void Hunters",
+   "platforms": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/void-hunters/z071fb",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Planetbase 2",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/planetbase-2/z56cd8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04-07",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Exodus",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/exodus-1/z3684a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Final Fantasy VII Revelation",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/final-fantasy-vii-revelation/zc6c12",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04-20",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Stronghold 4",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/stronghold-4/z47328",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04-27",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Mariachi Legends",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/mariachi-legends/z668a7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04-27",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Pony Island 2: Panda Circus",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/pony-island-2-panda-circus/z9688c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Awaken: Astral Blade",
+   "platforms": [
+    "PS4"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/awaken-astral-blade/zb696f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Copycat",
+   "platforms": [
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/copycat/z7679a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Door Kickers 2: Task Force North",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/door-kickers-2-task-force-north/ze4604",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Eloquence",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/eloquence/zf7143",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "First Dwarf",
+   "platforms": [
+    "PS5",
+    "XSX",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/first-dwarf/z66439",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Lords of the Fallen 2",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/lords-of-the-fallen-ii/zb6894",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "My Work Is Not Yet Done",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/my-work-is-not-yet-done/z25a75",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Nanzou: The Divine Court",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/builders-of-china/zb5d99",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Order Up!!",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/order-up/z124fe",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors/z57077",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Viking City Builder",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/viking-city-builder/z06550",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-04",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "We Grew Up in War",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/we-grew-up-in-war/zb6e97",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05-20",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "God of War: Laufey",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/god-of-war-laufey/zd7303",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05-20",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Persona 4 Revival",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/persona-4-revival/zf6e22",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "A Rat's Quest: The Way Back Home",
+   "platforms": [
+    "PS5",
+    "XSX",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/a-rats-quest-the-way-back-home/z65881",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Enemy of the State",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/enemy-of-the-state/z0636a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Forgotlings",
+   "platforms": [
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/forgotlings/z56672",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "Haunted Paws",
+   "platforms": [
+    "PC",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "switch"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/haunted-paws/zf705c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Leaden Sky",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/leaden-sky/zf60ed",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Lords of Ravage",
+   "platforms": [
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/lords-of-ravage/z56276",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Moonbriar",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/moonbriar/z4666b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Moth Kubit",
+   "platforms": [
+    "PC",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/moth-kubit/z3652f",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Pirates Outlaws 2: Heritage",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/pirates-outlaws-2-heritage/z0708a",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Spleen",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/spleen/z35e36",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "The Mighty Eighth VR",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-mighty-eighth/zd5bd2",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Thick as Thieves",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/thick-as-thieves/z96ba0",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "Ultimate Fishing Simulator 2",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/ultimate-fishing-simulator-2/zb5ada",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-05",
+   "date_precision": "month",
+   "estimated": true,
+   "title": "We Kill Monsters",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/we-kill-monsters/z966d9",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Acts of Blood",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/acts-of-blood/z06e0e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Alien Deathstorm",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/alien-deathstorm/zd7222",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Clutch",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Wyścigi",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/clutch/z572ff",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Daba: Land of Water Scar",
+   "platforms": [
+    "PC",
+    "PS5"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/daba-land-of-water-scar/zf6702",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Don't Kill Them All",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/dont-kill-them-all/za69d7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Endurance Motorsport Series",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Wyścigi",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/endurance-motorsport-series-1/z76926",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Enshrouded",
+   "platforms": [
+    "XSX"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/enshrouded/z36616",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Far Cry 3: Classic Edition",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/far-cry-3-classic-edition/z35167",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Football, Tactics & Glory 2",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/football-tactics-glory-world/z266db",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Gravity Circuit 2",
+   "platforms": [
+    "PC",
+    "PS5",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/gravity-circuit-2/z272fc",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Hearts of Iron IV: The Price of Peace",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/hearts-of-iron-iv-the-price-of-peace/z5756c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Honkai: Nexus Anima",
+   "platforms": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/honkai-nexus-anima/zf742b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Intravenous 3",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/intravenous-3/z27263",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Kirby and the World Beyond",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/kirby-and-the-world-beyond/z87449",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Kitsune: The Journey of Adashino",
+   "platforms": [
+    "PC",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "switch"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/fox-and-frog-travelers-the-demon-of-adashino-island/z16353",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Mega Man: Dual Override",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/mega-man-dual-override/z370d8",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Postal 2 Redux",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/postal-2-redux/z66e38",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Prospera",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/prospera/ze7412",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Son of Thanjai",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/son-of-thanjai/z0741d",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Squadron 42",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/squadron-42/z15525",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "The Expanse: Osiris Reborn",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/the-expanse-osiris-reborn/ze6e12",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Turok: Origins",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/turok-origins/za6baa",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-H1",
+   "date_precision": "half",
+   "estimated": false,
+   "title": "inZOI",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/inzoi/z16812",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-H1",
+   "date_precision": "half",
+   "estimated": false,
+   "title": "Super Zoo Story",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/super-zoo-story/z4636e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-H1",
+   "date_precision": "half",
+   "estimated": false,
+   "title": "UnderRail 2: Infusion",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/underrail-2-infusion/zd6bc2",
+   "source": "gry-online"
+  }
+ ]
+}
