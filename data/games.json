@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-04T07:12:35+01:00",
- "date_from": "2026-11-20",
+ "updated_at": "2026-12-07T07:16:51+01:00",
+ "date_from": "2026-11-23",
  "date_to": "2027-05-31",
- "count": 276,
+ "count": 281,
  "platforms": [
   {
    "id": "pc",
@@ -22,9 +22,9 @@
   }
  ],
  "counts_by_platform": {
-  "pc": 202,
-  "playstation": 98,
-  "xbox": 87,
+  "pc": 203,
+  "playstation": 105,
+  "xbox": 94,
   "switch": 84
  },
  "stale": false,
@@ -33,34 +33,16 @@
    "id": "gry-online",
    "name": "GRYOnline.pl – kalendarz premier",
    "ok": true,
-   "updated_at": "2026-12-04T07:12:35+01:00"
+   "updated_at": "2026-12-07T07:16:51+01:00"
   },
   {
    "id": "wikipedia",
    "name": "Wikipedia – listy premier z danego roku",
    "ok": true,
-   "updated_at": "2026-12-04T07:12:35+01:00"
+   "updated_at": "2026-12-07T07:16:51+01:00"
   }
  ],
  "games": [
-  {
-   "date": "2026-11-22",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Zombie Police: Midsummer Unhappy New Year",
-   "platforms": [
-    "PC",
-    "macOS"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
   {
    "date": "2026-11-24",
    "date_precision": "day",
@@ -120,7 +102,7 @@
    "date": "2026-11-25",
    "date_precision": "day",
    "estimated": false,
-   "title": "Mercenaries Grace: Black Feather and the Golden Right Arm",
+   "title": "Mercenaries Grace",
    "platforms": [
     "PS5"
    ],
@@ -147,7 +129,7 @@
    "genre": "Pinball",
    "early_access": false,
    "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "url": "https://en.wikipedia.org/wiki/Appulse_(video_game)",
    "source": "wikipedia"
   },
   {
@@ -404,6 +386,23 @@
     "playstation",
     "switch",
     "xbox"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Oh Demon! Fix My TV",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
    ],
    "genre": "Przygodowe",
    "early_access": false,
@@ -974,81 +973,7 @@
    "date": "2026-12-04",
    "date_precision": "day",
    "estimated": false,
-   "title": "A Game About Digging a Hole Together",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/a-game-about-digging-a-hole-together/zf75ba",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "AetherCycle",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "RPG",
-   "early_access": true,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/aethercycle/za758f",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Dirt Town",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": true,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/dirt-town/ze75aa",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Football Story",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/football-story/z075a3",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Monster Hunter: Wilds",
+   "title": "Monster Hunter Wilds",
    "platforms": [
     "Switch 2"
    ],
@@ -1057,9 +982,9 @@
    ],
    "genre": "RPG",
    "early_access": false,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/monster-hunter-wilds/zb6849",
-   "source": "gry-online"
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Monster_Hunter_Wilds",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-04",
@@ -1076,62 +1001,26 @@
    ],
    "genre": "Symulacje",
    "early_access": false,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/petit-planet/z86f9c",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Shunt & Haul: Rail Logistics",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": true,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/shunt-haul-rail-logistics/z175a4",
-   "source": "gry-online"
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Petit_Planet",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-05",
    "date_precision": "day",
    "estimated": false,
-   "title": "Luma Island",
-   "platforms": [
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "playstation",
-    "xbox"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/luma-island/zf6b3d",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-06",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Crimson Banner: War of Liberation",
+   "title": "The Regreening",
    "platforms": [
     "PC"
    ],
    "platform_ids": [
     "pc"
    ],
-   "genre": "Strategiczne",
+   "genre": "Cozy",
    "early_access": false,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/crimson-banner-war-of-liberation/z375b5",
-   "source": "gry-online"
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-07",
@@ -1205,17 +1094,17 @@
    "date": "2026-12-07",
    "date_precision": "day",
    "estimated": false,
-   "title": "The Regreening",
+   "title": "Steel Wolverines: Modern Armored Combat",
    "platforms": [
     "PC"
    ],
    "platform_ids": [
     "pc"
    ],
-   "genre": "Przygodowe",
-   "early_access": false,
+   "genre": "Strategiczne",
+   "early_access": true,
    "recent": false,
-   "url": "https://www.gry-online.pl/gry/the-regreening/z075ac",
+   "url": "https://www.gry-online.pl/gry/steel-wolverines-modern-armored-combat/z474a8",
    "source": "gry-online"
   },
   {
@@ -1380,6 +1269,25 @@
    "date": "2026-12-08",
    "date_precision": "day",
    "estimated": false,
+   "title": "Pizza Slice",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/pizza-slice/z171b7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Replaced",
    "platforms": [
     "Android"
@@ -1523,6 +1431,23 @@
    "date": "2026-12-09",
    "date_precision": "day",
    "estimated": false,
+   "title": "Mad Games Tycoon 2",
+   "platforms": [
+    "XSX"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/mad-games-tycoon-2/zb5c0c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
    "title": "MAR: Millions Are Rising",
    "platforms": [
     "PC"
@@ -1568,6 +1493,29 @@
    "early_access": false,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/riders-republic/ze5d0e",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/star-trek-voyager-across-the-unknown-year-of-hell-dlc/z775d7",
    "source": "gry-online"
   },
   {
@@ -1765,6 +1713,25 @@
    "date": "2026-12-10",
    "date_precision": "day",
    "estimated": false,
+   "title": "Plane Mechanic Simulator",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/plane-mechanic-simulator/z65386",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Professor Layton and the New World of Steam",
    "platforms": [
     "PS5",
@@ -1796,6 +1763,23 @@
    "early_access": false,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/ravenswatch/z263c6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Schedule I",
+   "platforms": [
+    "XSX"
+   ],
+   "platform_ids": [
+    "xbox"
+   ],
+   "genre": "Symulacje",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/schedule-i/z46cc8",
    "source": "gry-online"
   },
   {
@@ -1860,6 +1844,25 @@
    "early_access": false,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/hollow-knight-silksong-sea-of-sorrow/z375a6",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-11",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "I Am Jesus Christ",
+   "platforms": [
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/i-am-jesus-christ/ze7214",
    "source": "gry-online"
   },
   {
@@ -2029,7 +2032,29 @@
    "date": "2026-12-15",
    "date_precision": "day",
    "estimated": false,
-   "title": "Szkeletal: Estrogen Dracul's Potato Hunger",
+   "title": "Sanitarium Enhanced",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/sanitarium-enhanced/z575d5",
+   "source": "gry-online"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Szkeletal: Ziemniaczkowy głód estrogenowego Drakula",
    "platforms": [
     "PC"
    ],
@@ -2127,23 +2152,6 @@
    "early_access": true,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/salt-and-soil/z17523",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12",
-   "date_precision": "month",
-   "estimated": false,
-   "title": "Steel Wolverines: Modern Armored Combat",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": true,
-   "recent": false,
-   "url": "https://www.gry-online.pl/gry/steel-wolverines-modern-armored-combat/z474a8",
    "source": "gry-online"
   },
   {
@@ -2420,7 +2428,7 @@
   {
    "date": "2027-01-19",
    "date_precision": "day",
-   "estimated": true,
+   "estimated": false,
    "title": "Construction Simulator: Evolution",
    "platforms": [
     "PC"
@@ -2988,6 +2996,27 @@
    "source": "gry-online"
   },
   {
+   "date": "2027-02-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Mouse: P.I. for Hire - The Invincible Trio",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/mouse-pi-for-hire-the-invincible-trio/z675c7",
+   "source": "gry-online"
+  },
+  {
    "date": "2027-02-11",
    "date_precision": "day",
    "estimated": false,
@@ -3436,15 +3465,36 @@
    "estimated": false,
    "title": "The Talos Principle 3",
    "platforms": [
+    "PC",
+    "PS5",
     "XSX"
    ],
    "platform_ids": [
+    "pc",
+    "playstation",
     "xbox"
    ],
    "genre": "Logiczne",
    "early_access": false,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/the-talos-principle-3/z372c7",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03-11",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Victoria 3: Century of Strife",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/victoria-3-century-of-strife/z675d6",
    "source": "gry-online"
   },
   {
@@ -3496,6 +3546,23 @@
    "early_access": false,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/forge-of-the-fae/zc6b2b",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-03",
+   "date_precision": "month",
+   "estimated": false,
+   "title": "God Save Birmingham",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": true,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/god-save-birmingham/z26ab9",
    "source": "gry-online"
   },
   {
@@ -4032,6 +4099,23 @@
    "early_access": true,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/starfinder-afterlight/z46f5c",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q1",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Sword & Banner",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/sword-banner/z075ca",
    "source": "gry-online"
   },
   {
@@ -5017,6 +5101,27 @@
    "early_access": false,
    "recent": false,
    "url": "https://www.gry-online.pl/gry/postal-2-redux/z66e38",
+   "source": "gry-online"
+  },
+  {
+   "date": "2027-Q2",
+   "date_precision": "quarter",
+   "estimated": false,
+   "title": "Prison Architect 2",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://www.gry-online.pl/gry/prison-architect-2/z368a4",
    "source": "gry-online"
   },
   {
