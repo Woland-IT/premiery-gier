@@ -1,8 +1,4 @@
 date,date_precision,estimated,title,platforms,genre,early_access,recent,url,source
-2026-11-24,day,0,Everything is Crab,iOS; Android,Roguelike,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-11-24,day,0,Gothic 3 Classic,PS5; PS4; XSX; XONE,RPG,0,1,https://en.wikipedia.org/wiki/Gothic_3,wikipedia
-2026-11-25,day,0,KuloNiku: Bowl Up!,Switch 2; Switch,Symulacje,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-11-25,day,0,Mercenaries Grace,PS5,RPG,0,1,https://en.wikipedia.org/wiki/Mercenaries_Saga_Chronicles,wikipedia
 2026-11-26,day,0,Appulse,PC,Pinball,0,1,https://en.wikipedia.org/wiki/Appulse_(video_game),wikipedia
 2026-11-26,day,0,Azur Promilia (AS),PC; iOS; Android,RPG,0,1,https://en.wikipedia.org/wiki/Azur_Lane,wikipedia
 2026-11-26,day,0,Expelled from Paradise: The Stellar Angel,PC; Switch,Powieść wizualna,0,1,https://en.wikipedia.org/wiki/Expelled_from_Paradise,wikipedia
@@ -12,6 +8,7 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2026-11-26,day,0,The Spectrum Retreat Redux,PC; PS5; XSX,Logiczne,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
 2026-11-27,day,0,GRIME II,Switch 2; Switch,Akcji,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
 2026-11-27,day,0,MR. ELEVATOR,PS5,Przygodowe,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
+2026-11-28,day,0,Am I Nima,PC,Horror,0,1,https://en.wikipedia.org/wiki/Am_I_Nima,wikipedia
 2026-11-29,day,0,Senran Kagura: Shinovi NEXUS,iOS; Android,RPG,0,1,https://en.wikipedia.org/wiki/Senran_Kagura#Senran_Kagura:_Shinovi_NEXUS,wikipedia
 2026-11-30,day,0,GrimKeep,PC; PS5; macOS,Budowanie talii,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
 2026-11-30,day,0,Hakoniwa Electric,PC,Logiczne,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
@@ -50,48 +47,60 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2026-12-04,day,0,Monster Hunter Wilds,Switch 2,RPG,0,1,https://en.wikipedia.org/wiki/Monster_Hunter_Wilds,wikipedia
 2026-12-04,day,0,Petit Planet,PC; iOS; Android,Symulacje,0,1,https://en.wikipedia.org/wiki/Petit_Planet,wikipedia
 2026-12-05,day,0,The Regreening,PC,Cozy,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-12-07,day,0,Coral Island,Switch 2,RPG,0,0,https://www.gry-online.pl/gry/coral-island/z45def,gry-online
-2026-12-07,day,0,Fart Together,PC,Zręcznościowe,0,0,https://www.gry-online.pl/gry/fart-together/z275b4,gry-online
-2026-12-07,day,0,Mik,PC,Zręcznościowe,0,0,https://www.gry-online.pl/gry/mik/z475b6,gry-online
-2026-12-07,day,0,Muri: Wildwoods,PC,Zręcznościowe,0,0,https://www.gry-online.pl/gry/muri-wildwoods/z575b7,gry-online
-2026-12-07,day,0,Steel Wolverines: Modern Armored Combat,PC,Strategiczne,1,0,https://www.gry-online.pl/gry/steel-wolverines-modern-armored-combat/z474a8,gry-online
-2026-12-07,day,0,Trollheim: Gnomes,PC,Akcji,1,0,https://www.gry-online.pl/gry/trollheim-gnomes/z275a5,gry-online
-2026-12-08,day,0,Ancestors: The Humankind Odyssey,PS5; XSX; Switch 2,Symulacje,0,0,https://www.gry-online.pl/gry/ancestors-the-humankind-odyssey/z74210,gry-online
-2026-12-08,day,0,Don't Fret,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/dont-fret/z075bb,gry-online
-2026-12-08,day,0,Drunken Goddess Reflux,PC,Logiczne,0,0,https://www.gry-online.pl/gry/drunken-goddess-reflux/z175ad,gry-online
-2026-12-08,day,0,Edenfall: Legacy of the First Wardens,PC,Akcji,0,0,https://www.gry-online.pl/gry/edenfall-legacy-of-the-first-wardens/z275bd,gry-online
-2026-12-08,day,0,Elements Destiny,PC; PS5; PS4; XSX; XONE,RPG,0,0,https://www.gry-online.pl/gry/elements-destiny/z675b8,gry-online
-2026-12-08,day,0,Guns of Eschaton,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/guns-of-eschaton/z17361,gry-online
-2026-12-08,day,0,Jurassic World Evolution 3: Sanctuary Expansion,PC; PS5; XSX,Strategiczne,0,0,https://www.gry-online.pl/gry/jurassic-world-evolution-3-sanctuary-expansion/z075b2,gry-online
-2026-12-08,day,0,Pizza Slice,PS5; XSX,Symulacje,0,0,https://www.gry-online.pl/gry/pizza-slice/z171b7,gry-online
-2026-12-08,day,0,Replaced,Android,Akcji,0,0,https://www.gry-online.pl/gry/replaced/z15fbd,gry-online
-2026-12-08,day,0,Rule of Iron: Dark Age,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/rule-of-iron-dark-age/z175bc,gry-online
-2026-12-08,day,0,The Planet Crafter: Magnetaris,PC; PS5; XSX,Symulacje,0,0,https://www.gry-online.pl/gry/the-planet-crafter-magnetaris/z275ae,gry-online
-2026-12-08,day,0,"Warhammer 40,000: Rogue Trader - Processional of the Damned",PC; PS5; XSX; Switch 2,RPG,0,0,https://www.gry-online.pl/gry/warhammer-40000-rogue-trader-processional-of-the-damned/z77484,gry-online
-2026-12-09,day,0,Dispatch,iOS; Android,Przygodowe,0,0,https://www.gry-online.pl/gry/dispatch/zb6f78,gry-online
-2026-12-09,day,0,FPV Military Kamikaze Drone Simulator,PC,Symulacje,1,0,https://www.gry-online.pl/gry/fpv-military-kamikaze-drone-simulator/z075c1,gry-online
-2026-12-09,day,0,HavenCraft,PC,Strategiczne,1,0,https://www.gry-online.pl/gry/havencraft/z175c2,gry-online
-2026-12-09,day,0,How to Hunt,PC,Symulacje,0,0,https://www.gry-online.pl/gry/how-to-hunt/z475bf,gry-online
-2026-12-09,day,0,Mad Games Tycoon 2,XSX,Strategiczne,0,0,https://www.gry-online.pl/gry/mad-games-tycoon-2/zb5c0c,gry-online
-2026-12-09,day,0,MAR: Millions Are Rising,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/mar-millions-are-rising/zf75c0,gry-online
-2026-12-09,day,0,Professor Layton and the New World of Steam,PC,Przygodowe,0,0,https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562,gry-online
-2026-12-09,day,0,Riders Republic,Switch 2,Sportowe,0,0,https://www.gry-online.pl/gry/riders-republic/ze5d0e,gry-online
-2026-12-09,day,0,Star Trek: Voyager - Across the Unknown - Year of Hell DLC,PC; PS5; XSX; Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/star-trek-voyager-across-the-unknown-year-of-hell-dlc/z775d7,gry-online
-2026-12-09,day,0,Surviving Mars: Relaunched - Machine Utopia,PC; PS5; XSX,Strategiczne,0,0,https://www.gry-online.pl/gry/surviving-mars-relaunched-machine-utopia/z375af,gry-online
-2026-12-09,day,0,Theatre of War: Rearmed,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/theatre-of-war-rearmed/z674e6,gry-online
-2026-12-09,day,0,Wartales: Knights of Fardensa,PC,RPG,0,0,https://www.gry-online.pl/gry/wartales-knights-of-fardensa/z1753b,gry-online
-2026-12-09,day,0,Winter Burrow: Below the Ice,PC; XSX; XONE,Przygodowe,0,0,https://www.gry-online.pl/gry/winter-burrow-below-the-ice/z375be,gry-online
-2026-12-09,day,0,Wish Upon A Llama,PC; PS5; PS4; XSX; XONE; Switch,RPG,0,0,https://www.gry-online.pl/gry/wish-upon-a-llama/ze75b0,gry-online
+2026-12-07,day,0,Coral Island,Switch 2,RPG,0,1,https://www.gry-online.pl/gry/coral-island/z45def,gry-online
+2026-12-07,day,0,Fart Together,PC,Zręcznościowe,0,1,https://www.gry-online.pl/gry/fart-together/z275b4,gry-online
+2026-12-07,day,0,Mik,PC,Zręcznościowe,0,1,https://www.gry-online.pl/gry/mik/z475b6,gry-online
+2026-12-07,day,0,Mouse Work,Switch 2,Towarzyskie,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
+2026-12-07,day,0,Muri: Wildwoods,PC,Zręcznościowe,0,1,https://www.gry-online.pl/gry/muri-wildwoods/z575b7,gry-online
+2026-12-07,day,0,Steel Wolverines: Modern Armored Combat,PC,Strategiczne,1,1,https://www.gry-online.pl/gry/steel-wolverines-modern-armored-combat/z474a8,gry-online
+2026-12-07,day,0,Trollheim: Gnomes,PC,Akcji,1,1,https://www.gry-online.pl/gry/trollheim-gnomes/z275a5,gry-online
+2026-12-08,day,0,Ancestors: The Humankind Odyssey,PS5; XSX; Switch 2,Symulacje,0,1,https://www.gry-online.pl/gry/ancestors-the-humankind-odyssey/z74210,gry-online
+2026-12-08,day,0,Don't Fret,PC; PS5; XSX,Akcji,0,1,https://www.gry-online.pl/gry/dont-fret/z075bb,gry-online
+2026-12-08,day,0,Drunken Goddess Reflux,PC,Logiczne,0,1,https://www.gry-online.pl/gry/drunken-goddess-reflux/z175ad,gry-online
+2026-12-08,day,0,Edenfall: Legacy of the First Wardens,PC,Akcji,0,1,https://www.gry-online.pl/gry/edenfall-legacy-of-the-first-wardens/z275bd,gry-online
+2026-12-08,day,0,Elements Destiny,PC; PS5; PS4; XSX; XONE,RPG,0,1,https://www.gry-online.pl/gry/elements-destiny/z675b8,gry-online
+2026-12-08,day,0,Guns of Eschaton,PC; PS5; XSX,Akcji,0,1,https://www.gry-online.pl/gry/guns-of-eschaton/z17361,gry-online
+2026-12-08,day,0,Jurassic World Evolution 3: Sanctuary Expansion,PC; PS5; XSX,Strategiczne,0,1,https://www.gry-online.pl/gry/jurassic-world-evolution-3-sanctuary-expansion/z075b2,gry-online
+2026-12-08,day,0,Palia – Nintendo Switch 2 Edition,Switch 2,Symulacje,0,1,https://en.wikipedia.org/wiki/Palia,wikipedia
+2026-12-08,day,0,Pizza Slice,PS5; XSX,Symulacje,0,1,https://www.gry-online.pl/gry/pizza-slice/z171b7,gry-online
+2026-12-08,day,0,Replaced,Android,Akcji,0,1,https://www.gry-online.pl/gry/replaced/z15fbd,gry-online
+2026-12-08,day,0,Rule of Iron: Dark Age,PC,Strategiczne,0,1,https://www.gry-online.pl/gry/rule-of-iron-dark-age/z175bc,gry-online
+2026-12-08,day,0,Something is Wrong with the Library,PC,Symulacje,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
+2026-12-08,day,0,The Planet Crafter: Magnetaris,PC; PS5; XSX,Symulacje,0,1,https://www.gry-online.pl/gry/the-planet-crafter-magnetaris/z275ae,gry-online
+2026-12-08,day,0,"Warhammer 40,000: Rogue Trader - Processional of the Damned",PC; PS5; XSX; Switch 2,RPG,0,1,https://www.gry-online.pl/gry/warhammer-40000-rogue-trader-processional-of-the-damned/z77484,gry-online
+2026-12-09,day,0,A-Train 9 Prime Line,PC,Symulacje,0,1,https://en.wikipedia.org/wiki/A-Train#A-Train_9,wikipedia
+2026-12-09,day,0,Dispatch,iOS; Android,Przygodowe,0,1,https://www.gry-online.pl/gry/dispatch/zb6f78,gry-online
+2026-12-09,day,0,FPV Military Kamikaze Drone Simulator,PC,Symulacje,1,1,https://www.gry-online.pl/gry/fpv-military-kamikaze-drone-simulator/z075c1,gry-online
+2026-12-09,day,0,HavenCraft,PC,Strategiczne,1,1,https://www.gry-online.pl/gry/havencraft/z175c2,gry-online
+2026-12-09,day,0,How to Hunt,PC,Symulacje,0,1,https://www.gry-online.pl/gry/how-to-hunt/z475bf,gry-online
+2026-12-09,day,0,Mad Games Tycoon 2,XSX,Strategiczne,0,1,https://www.gry-online.pl/gry/mad-games-tycoon-2/zb5c0c,gry-online
+2026-12-09,day,0,MAR: Millions Are Rising,PC,Strategiczne,0,1,https://www.gry-online.pl/gry/mar-millions-are-rising/zf75c0,gry-online
+2026-12-09,day,0,Professor Layton and the New World of Steam,PC,Przygodowe,0,1,https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562,gry-online
+2026-12-09,day,0,Riders Republic,Switch 2,Sportowe,0,1,https://www.gry-online.pl/gry/riders-republic/ze5d0e,gry-online
+2026-12-09,day,0,Star Trek: Voyager - Across the Unknown - Year of Hell DLC,PC; PS5; XSX; Switch 2,Strategiczne,0,1,https://www.gry-online.pl/gry/star-trek-voyager-across-the-unknown-year-of-hell-dlc/z775d7,gry-online
+2026-12-09,day,0,Surviving Mars: Relaunched - Machine Utopia,PC; PS5; XSX,Strategiczne,0,1,https://www.gry-online.pl/gry/surviving-mars-relaunched-machine-utopia/z375af,gry-online
+2026-12-09,day,0,Theatre of War: Rearmed,PC,Strategiczne,0,1,https://www.gry-online.pl/gry/theatre-of-war-rearmed/z674e6,gry-online
+2026-12-09,day,0,There Are No Ghosts at the Grand,PC,Symulacje,0,1,https://en.wikipedia.org/wiki/There_Are_No_Ghosts_at_the_Grand,wikipedia
+2026-12-09,day,0,Wartales: Knights of Fardensa,PC,RPG,0,1,https://www.gry-online.pl/gry/wartales-knights-of-fardensa/z1753b,gry-online
+2026-12-09,day,0,Winter Burrow: Below the Ice,PC; XSX; XONE,Przygodowe,0,1,https://www.gry-online.pl/gry/winter-burrow-below-the-ice/z375be,gry-online
+2026-12-09,day,0,Winter Whiskers,PC; macOS,Symulacje,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
+2026-12-09,day,0,Wish Upon A Llama,PC; PS5; PS4; XSX; XONE; Switch,RPG,0,1,https://www.gry-online.pl/gry/wish-upon-a-llama/ze75b0,gry-online
+2026-12-09,day,0,Wonderfall,PC,Akcji,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
 2026-12-10,day,0,10 Million Pixels,PC,Zręcznościowe,0,0,https://www.gry-online.pl/gry/10-million-pixels/zb7578,gry-online
+2026-12-10,day,0,Arctic Eggs,PS5; Switch,Symulacje,0,0,https://en.wikipedia.org/wiki/Arctic_Eggs,wikipedia
 2026-12-10,day,0,Attack on Titan 3,PC; PS5; XSX; Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/attack-on-titan-3/z07315,gry-online
 2026-12-10,day,0,Basileia,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/basileia/z375c4,gry-online
 2026-12-10,day,0,Citystate Metropolis,PC,Strategiczne,1,0,https://www.gry-online.pl/gry/citystate-metropolis/z46fa7,gry-online
 2026-12-10,day,0,Meltdown Crew,PC,Symulacje,0,0,https://www.gry-online.pl/gry/meltdown-crew/z175b3,gry-online
+2026-12-10,day,0,Mercenaries Grace,Switch,RPG,0,0,https://en.wikipedia.org/wiki/Mercenaries_Saga_Chronicles,wikipedia
+2026-12-10,day,0,Ninja Baseball League-Man: Bases Loaded,PC; PS5; XSX; Switch 2,Brawler,0,0,https://en.wikipedia.org/wiki/Ninja_Baseball_Bat_Man,wikipedia
+2026-12-10,day,0,Picross S Climax,Switch 2; Switch,Logiczne,0,0,https://en.wikipedia.org/wiki/Picross_S,wikipedia
 2026-12-10,day,0,Plane Mechanic Simulator,PS5; XSX,Symulacje,0,0,https://www.gry-online.pl/gry/plane-mechanic-simulator/z65386,gry-online
 2026-12-10,day,0,Professor Layton and the New World of Steam,PS5; Switch 2; Switch,Przygodowe,0,0,https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562,gry-online
 2026-12-10,day,0,Ravenswatch,Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/ravenswatch/z263c6,gry-online
 2026-12-10,day,0,Schedule I,XSX,Symulacje,1,0,https://www.gry-online.pl/gry/schedule-i/z46cc8,gry-online
 2026-12-10,day,0,Stage Tour,PC; PS5; XSX,Towarzyskie,0,0,https://www.gry-online.pl/gry/stage-tour/zf75b1,gry-online
+2026-12-10,day,0,Super Yanoman Collection,PC; PS5; Switch 2; Switch,-N,0,0,#cite_note-1242,wikipedia
 2026-12-10,day,0,SuperCitycon,PC,Strategiczne,1,0,https://www.gry-online.pl/gry/supercitycon/z275c3,gry-online
 2026-12-11,day,0,Hollow Knight: Silksong - Sea of Sorrow,PC; PS5; PS4; XSX; XONE; Switch 2; Switch,Akcji,0,0,https://www.gry-online.pl/gry/hollow-knight-silksong-sea-of-sorrow/z375a6,gry-online
 2026-12-11,day,0,I Am Jesus Christ,PS5; XSX,Przygodowe,0,0,https://www.gry-online.pl/gry/i-am-jesus-christ/ze7214,gry-online
@@ -102,12 +111,20 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2026-12-15,day,0,Commandos: Origins,Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/commandos-origins/z45ee5,gry-online
 2026-12-15,day,0,Commandos: Origins - No Man Left Behind,Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/commandos-origins-no-man-left-behind/zf7242,gry-online
 2026-12-15,day,0,Commandos: Origins - Shadows over Crete,Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/commandos-origins-shadows-over-crete/z47049,gry-online
+2026-12-15,day,0,Commandos: Origins Deluxe Edition,Switch 2,RTS,0,0,https://en.wikipedia.org/wiki/Commandos:_Origins,wikipedia
 2026-12-15,day,0,Defilade,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/defilade/z97468,gry-online
 2026-12-15,day,0,Elements Destiny,Switch,RPG,0,0,https://www.gry-online.pl/gry/elements-destiny/z675b8,gry-online
+2026-12-15,day,0,Hubert,PS5,Przygodowe,0,0,https://en.wikipedia.org/wiki/Hubert_(video_game),wikipedia
 2026-12-15,day,0,Sanitarium Enhanced,PC; PS5; PS4; XSX,Przygodowe,0,0,https://www.gry-online.pl/gry/sanitarium-enhanced/z575d5,gry-online
+2026-12-15,day,0,Star Wars: The Old Republic – Masters of the Force,PC; macOS,MMO,0,0,https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic#Masters_of_the_Force,wikipedia
 2026-12-15,day,0,Szkeletal: Ziemniaczkowy głód estrogenowego Drakula,PC,Akcji,0,0,https://www.gry-online.pl/gry/szkeletal-ziemniaczkowy-glod-estrogenowego-drakula/z475c5,gry-online
+2026-12-15,day,0,Yooka-Laylee and the Impossible Lair: Definitive Edition,PC; PS5; Switch 2,Zręcznościowe,0,0,https://en.wikipedia.org/wiki/Yooka-Laylee_and_the_Impossible_Lair,wikipedia
 2026-12-16,day,0,There Are No Ghosts at the Grand,PC,Akcji,1,0,https://www.gry-online.pl/gry/there-are-no-ghosts-at-the-grand/z16ef0,gry-online
+2026-12-17,day,0,Ao Oni 2,,,0,0,https://en.wikipedia.org/wiki/Ao_Oni,wikipedia
+2026-12-17,day,0,Ao Oni: The Horror of Blueberry Onsen Plus,PS5,Horror,0,0,https://en.wikipedia.org/wiki/Ao_Oni,wikipedia
 2026-12-17,day,0,NiOh 3: Bloody Insurrection,PC; PS5,RPG,0,0,https://www.gry-online.pl/gry/nioh-3-bloody-insurrection/zd7598,gry-online
+2026-12-17,day,0,Sunsoft is Back! Retro Game Selection 2,PC; PS5; Switch,-N,0,0,#cite_note-1264,wikipedia
+2026-12-17,day,0,Uta no Prince-sama: Shining Live,Switch,Muzyczne,0,0,https://en.wikipedia.org/wiki/Uta_no_Prince-sama,wikipedia
 2026-12-22,day,0,Demon Turf,Switch 2,Zręcznościowe,0,0,https://www.gry-online.pl/gry/demon-turf/zc5c0d,gry-online
 2026-12,month,0,Beautiful Light,PC,Akcji,1,0,https://www.gry-online.pl/gry/beautiful-light/z7667d,gry-online
 2026-12,month,1,Salt and Soil,PC,Strategiczne,1,0,https://www.gry-online.pl/gry/salt-and-soil/z17523,gry-online
@@ -122,47 +139,73 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2027-01-07,day,0,Emberville,PC,RPG,1,0,https://www.gry-online.pl/gry/emberville/z57158,gry-online
 2027-01-12,day,0,DeadPoly,PC,Akcji,0,0,https://www.gry-online.pl/gry/deadpoly/z574f4,gry-online
 2027-01-13,day,0,Guild Wars: Afterlife,PC; iOS; Android,RPG,0,0,https://www.gry-online.pl/gry/guild-wars-afterlife/z67528,gry-online
+2027-01-13,day,0,Lucky Luke: The Lonesome Cowboy Collection,PC; PS5; PS4; XSX; XONE; Switch 2; Switch,Strzelanki,0,0,https://en.wikipedia.org/wiki/Lucky_Luke#Compilations,wikipedia
+2027-01-14,day,0,Danganronpa 2×2,PC; PS5; XSX; Switch 2; Switch,Powieść wizualna,0,0,https://en.wikipedia.org/wiki/Danganronpa_2%C3%972,wikipedia
+2027-01-14,day,0,Terranigma,PC; PS5; PS4; XSX; Switch 2; Switch,RPG,0,0,https://en.wikipedia.org/wiki/Terranigma,wikipedia
 2027-01-15,day,0,Ananta,PC; PS5; iOS; Android,RPG,0,0,https://www.gry-online.pl/gry/ananta/z66790,gry-online
+2027-01-15,day,0,Fitness Boxing: Touken Ranbu – Shutsujin! Exercise Honmaru,Switch 2; Switch,Fitness,0,0,https://en.wikipedia.org/wiki/Fitness_Boxing,wikipedia
 2027-01-15,day,0,Stranger Than Heaven,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/stranger-than-heaven/z26ba9,gry-online
 2027-01-15,day,0,TankRat,PC,Akcji,0,0,https://www.gry-online.pl/gry/tankrat/z47418,gry-online
+2027-01-18,day,0,"Cook, Serve, Delicious!: Re-Mustard!",PC,Cooking,0,0,"https://en.wikipedia.org/wiki/Cook,_Serve,_Delicious!",wikipedia
 2027-01-18,day,0,"Cook, Serve, Delicious: Remustard!",PC,Zręcznościowe,0,0,https://www.gry-online.pl/gry/cook-serve-delicious-re-mustard/ze670a,gry-online
 2027-01-19,day,0,Construction Simulator: Evolution,PC,Symulacje,1,0,https://www.gry-online.pl/gry/construction-simulator-evolution/z3729a,gry-online
 2027-01-19,day,0,Titan Quest 2,PC; PS5; XSX,RPG,0,0,https://www.gry-online.pl/gry/titan-quest-2/ze604d,gry-online
+2027-01-19,day,0,Titan Quest II,PC; PS5; XSX,RPG,0,0,https://en.wikipedia.org/wiki/Titan_Quest_II,wikipedia
 2027-01-20,day,0,Usual June,PC; XSX,Akcji,0,0,https://www.gry-online.pl/gry/usual-june/zc6886,gry-online
+2027-01-21,day,0,Arizona Sunshine,PC; PS5; XSX; Switch 2,TPS,0,0,https://en.wikipedia.org/wiki/Arizona_Sunshine,wikipedia
 2027-01-21,day,0,Broken Sword: The Smoking Mirror - Reforged,PC; PS5; XSX; Switch 2; Switch,Przygodowe,0,0,https://www.gry-online.pl/gry/broken-sword-the-smoking-mirror-reforged/z46fc5,gry-online
 2027-01-21,day,0,CALX,PC,Akcji,0,0,https://www.gry-online.pl/gry/calx/z072eb,gry-online
+2027-01-21,day,0,Demon Tides,PS5; Switch 2; Switch,Zręcznościowe,0,0,https://en.wikipedia.org/wiki/Demon_Tides,wikipedia
+2027-01-21,day,0,Dungeons & Dragons: Long Rest Tavern,PC,CMS,0,0,https://en.wikipedia.org/wiki/List_of_Dungeons_%26_Dragons_video_games,wikipedia
 2027-01-21,day,0,Frostrail,PC,Akcji,1,0,https://www.gry-online.pl/gry/frostrail/ze6d3a,gry-online
 2027-01-21,day,0,Hawthorn,PC,RPG,1,0,https://www.gry-online.pl/gry/hawthorn/zd6b3b,gry-online
 2027-01-21,day,0,Hellcard II,PC,RPG,0,0,https://www.gry-online.pl/gry/hellcard-ii/z67195,gry-online
 2027-01-21,day,0,Panzer Dragoon II Zwei: Remake,PC; PS5; XSX; Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/panzer-dragoon-ii-zwei-remake/z86f57,gry-online
+2027-01-21,day,0,RollerCoaster Tycoon Wonderworks,PC,CMS,0,0,https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_Wonderworks,wikipedia
+2027-01-21,day,0,Starfinder: Afterlight,PC,RPG,0,0,https://en.wikipedia.org/wiki/Starfinder_Roleplaying_Game,wikipedia
+2027-01-21,day,0,Temtem: Swarm,Switch,Akcji,0,0,https://en.wikipedia.org/wiki/Temtem,wikipedia
 2027-01-21,day,0,Wandering Sword,XSX; Switch 2; Switch,RPG,0,0,https://www.gry-online.pl/gry/codename-wandering-sword/ze631d,gry-online
 2027-01-22,day,0,UnderMire,PC,Akcji,0,0,https://www.gry-online.pl/gry/undermire/z37534,gry-online
 2027-01-26,day,0,Everything is Crab,PS5; XSX; Switch 2; Switch,Akcji,0,0,https://www.gry-online.pl/gry/everything-is-crab/z67294,gry-online
 2027-01-26,day,0,Forza Horizon 6,PS5,Wyścigi,0,0,https://www.gry-online.pl/gry/forza-horizon-6/zb69ff,gry-online
+2027-01-27,day,0,Caladrius 2/Dark Element,PC; PS5; Switch,Shoot 'em up,0,0,https://en.wikipedia.org/wiki/Caladrius_(video_game),wikipedia
 2027-01-27,day,0,Hollow Home,PC,RPG,0,0,https://www.gry-online.pl/gry/hollow-home/z26741,gry-online
 2027-01-28,day,0,Earth Defense Force 6,Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/earth-defense-force-6/zb678f,gry-online
+2027-01-28,day,0,Fate/Extra Record,PC; PS5; PS4; Switch 2; Switch,RPG,0,0,https://en.wikipedia.org/wiki/Fate/Extra_Record,wikipedia
 2027-01-28,day,0,Gal Guardians: Servants of the Dark,Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/gal-guardians-servants-of-the-dark/z26cd5,gry-online
+2027-01-28,day,0,Karous: The Blur of Re:venant – New Order,PS5; PS4; Switch,Scrolling shooter (vertical),0,0,https://en.wikipedia.org/wiki/Karous,wikipedia
 2027-01-28,day,0,Metroid Ravenous,Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/metroid-ravenous/z77448,gry-online
 2027-01-28,day,0,NiOh 3,XSX,RPG,0,0,https://www.gry-online.pl/gry/nioh-3/z16dfa,gry-online
 2027-01-28,day,0,NiOh 3: Bloody Insurrection,XSX,RPG,0,0,https://www.gry-online.pl/gry/nioh-3-bloody-insurrection/zd7598,gry-online
 2027-01-28,day,0,NiOh 3: Hell Rising,XSX,RPG,0,0,https://www.gry-online.pl/gry/nioh-3-hell-rising/z573d7,gry-online
+2027-01-28,day,0,Taito Milestones 5,Switch,Shoot 'em up,0,0,https://en.wikipedia.org/wiki/Taito#Compilations,wikipedia
 2027-01-28,day,0,Tropico 7,PC; PS5; XSX; Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/tropico-7/zc6f00,gry-online
 2027-01-28,day,0,Until Dawn 2,PS5,Przygodowe,0,0,https://www.gry-online.pl/gry/until-dawn-2/zb7301,gry-online
 2027-01-28,day,0,"Warhammer 40,000: Dark Heresy",PC; PS5; XSX,RPG,0,0,https://www.gry-online.pl/gry/warhammer-40000-dark-heresy/ze6dd0,gry-online
 2027-01-28,day,0,Witchbrook,PC; PS5; XSX; XONE; Switch 2; Switch,RPG,0,0,https://www.gry-online.pl/gry/witchbrook/z151e6,gry-online
 2027-01-29,day,0,Rockbeasts,PC; PS5; XSX; Switch 2; Switch,RPG,0,0,https://www.gry-online.pl/gry/rockbeasts/ze6ca4,gry-online
+2027-01-29,day,0,The Streamer's Alt Account Labyrinth,PC; macOS,Powieść wizualna,0,0,https://en.wikipedia.org/wiki/Magical_Girl_Witch_Trials,wikipedia
 2027-01,month,0,Slime Rancher 2,Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/slime-rancher-2/z45fb7,gry-online
 2027-02-02,day,0,Elta: Defy All Gods,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/elta-defy-all-gods/z57419,gry-online
 2027-02-03,day,0,Iron Frontier,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/iron-frontier/z17532,gry-online
+2027-02-04,day,0,He-Man and the Masters of the Universe: Dragon Pearl of Destruction,PC; PS5; PS4; XSX; XONE; Switch,Brawler,0,0,https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe:_Dragon_Pearl_of_Destruction,wikipedia
 2027-02-04,day,0,Metro 2039,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/metro-2039/z1725c,gry-online
+2027-02-04,day,0,Muramasa: Revenant Blades,PC; PS5; Switch 2; Switch,RPG,0,0,https://en.wikipedia.org/wiki/Muramasa:_Revenant_Blades,wikipedia
+2027-02-04,day,0,Romancing SaGa 3: Destinies United,PC; PS5; XSX; Switch 2; Switch,RPG,0,0,https://en.wikipedia.org/wiki/Romancing_SaGa_3:_Destinies_United,wikipedia
 2027-02-08,day,0,Outward 2,PC,RPG,1,0,https://www.gry-online.pl/gry/outward-2/z5693c,gry-online
 2027-02-10,day,0,Mouse: P.I. for Hire - The Invincible Trio,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/mouse-pi-for-hire-the-invincible-trio/z675c7,gry-online
+2027-02-11,day,0,Astonishia Story,PC; PS5; Switch 2; Switch,RPG,0,0,https://en.wikipedia.org/wiki/Astonishia_Story,wikipedia
 2027-02-11,day,0,Let's Build a Dungeon,PC; XSX; XONE,Strategiczne,1,0,https://www.gry-online.pl/gry/lets-build-a-dungeon/za6aab,gry-online
 2027-02-12,day,0,Tomb Raider: Legacy of Atlantis,PC; PS5; XSX; Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/tomb-raider-legacy-of-atlantis/zc70d1,gry-online
 2027-02-16,day,0,Orc Warchief,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/orc-warchief/za6a1b,gry-online
+2027-02-16,day,0,Yu-Gi-Oh! Tag Force GX,PC; Switch 2; Switch,DCCG,0,0,https://en.wikipedia.org/wiki/List_of_Yu-Gi-Oh!_video_games#2020s,wikipedia
+2027-02-17,day,0,Among Us Story: On Guard,PC; Switch 2; iOS; Android; macOS,Przygodowe,0,0,https://en.wikipedia.org/wiki/Among_Us_Story:_On_Guard,wikipedia
 2027-02-18,day,0,Persona 4 Revival,PC; PS5; XSX,RPG,0,0,https://www.gry-online.pl/gry/persona-4-revival/zf6e22,gry-online
+2027-02-18,day,0,Psikyo Memories,PS5; Switch 2,Shoot 'em up,0,0,https://en.wikipedia.org/wiki/Psikyo#Compilations,wikipedia
 2027-02-23,day,0,Fable,PC; PS5; XSX,RPG,0,0,https://www.gry-online.pl/gry/fable-4/z85c79,gry-online
 2027-02-23,day,0,Final Fantasy XIV: Evercold,PC; PS5; PS4; XSX; Switch 2,RPG,0,0,https://www.gry-online.pl/gry/final-fantasy-xiv-evercold/z2728a,gry-online
+2027-02-25,day,0,Atelier Karia: The Night Kingdom & the Guide of Memories,PC; PS5; XSX; Switch 2,RPG,0,0,https://en.wikipedia.org/wiki/Atelier_Karia:_The_Night_Kingdom_%26_the_Guide_of_Memories,wikipedia
+2027-02-25,day,0,Hyrule Warriors: Age of Calamity – Definitive Edition,Switch 2,Hack and slash,0,0,https://en.wikipedia.org/wiki/Hyrule_Warriors:_Age_of_Calamity,wikipedia
 2027-02-25,day,0,Ys VIII: Lacrimosa of Dana,Switch 2,RPG,0,0,https://www.gry-online.pl/gry/ys-viii-lacrimosa-of-dana/z24b9c,gry-online
 2027-02,month,1,30 Days on Ship,PC,Symulacje,0,0,https://www.gry-online.pl/gry/30-days-on-ship/z169a1,gry-online
 2027-02,month,1,Dungeon & Fighter: Overkill,PC,RPG,0,0,https://www.gry-online.pl/gry/dungeon-fighter-overkill/z35f35,gry-online
@@ -171,7 +214,11 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2027-02,month,1,Setting Sun,PC,Akcji,0,0,https://www.gry-online.pl/gry/setting-sun/z66079,gry-online
 2027-03-02,day,0,State of Decay 3,PC,Akcji,1,0,https://www.gry-online.pl/gry/state-of-decay-3/z75c78,gry-online
 2027-03-03,day,0,Matcho,PC; PS5,Akcji,0,0,https://www.gry-online.pl/gry/matcho/z76287,gry-online
+2027-03-04,day,0,Cassette Beasts 2002,PC; PS5; XSX; Switch 2; Linux,RPG,0,0,https://en.wikipedia.org/wiki/Cassette_Beasts,wikipedia
 2027-03-04,day,0,Kirby and the World Beyond,Switch 2,Zręcznościowe,0,0,https://www.gry-online.pl/gry/kirby-and-the-world-beyond/z87449,gry-online
+2027-03-04,day,0,Next: The Portopia Serial Murder Case,PC; Switch 2; Switch,Przygodowe,0,0,https://en.wikipedia.org/wiki/The_Portopia_Serial_Murder_Case,wikipedia
+2027-03-04,day,0,Shin-chan: Me and the Professor on Summer Vacation,Switch 2,Przygodowe,0,0,https://en.wikipedia.org/wiki/Shin-chan:_Me_and_the_Professor_on_Summer_Vacation,wikipedia
+2027-03-04,day,0,Shin-chan: Shiro and the Coal Town,,,0,0,https://en.wikipedia.org/wiki/Crayon_Shin-chan#Video_games,wikipedia
 2027-03-04,day,0,Trine 6: Together in Time,PC; PS5; XSX; Switch 2; Switch,Zręcznościowe,0,0,https://www.gry-online.pl/gry/trine-6-together-in-time/z37318,gry-online
 2027-03-04,day,0,Wo Long 2: Wings of Ember,PC; PS5; XSX; Switch 2,RPG,0,0,https://www.gry-online.pl/gry/wo-long-2/z1731f,gry-online
 2027-03-05,day,0,Gundam: Rogue Orbit,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/gundam-rogue-orbit/ze733a,gry-online
@@ -182,8 +229,14 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2027-03-11,day,0,Road Kings,PC; PS5; XSX,Symulacje,0,0,https://www.gry-online.pl/gry/road-kings/z56ef4,gry-online
 2027-03-11,day,0,The Talos Principle 3,PC; PS5; XSX,Logiczne,0,0,https://www.gry-online.pl/gry/the-talos-principle-3/z372c7,gry-online
 2027-03-11,day,0,Victoria 3: Century of Strife,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/victoria-3-century-of-strife/z675d6,gry-online
+2027-03-12,day,0,Nobunaga's Ambition: Hishou (JP/AS),PC; PS5; Switch 2,TBT,0,0,https://en.wikipedia.org/wiki/Nobunaga%27s_Ambition,wikipedia
 2027-03-18,day,0,007: First Light,Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/007-first-light/ze5da4,gry-online
+2027-03-18,day,0,Earth Defense Force 6.2: Invaders from Another World,PS5,TPS,0,0,https://en.wikipedia.org/wiki/Earth_Defense_Force_6,wikipedia
+2027-03-18,day,0,The Apothecary Diaries: The False Imperial Brother,PC; PS5; Switch 2; Switch,Przygodowe,0,0,https://en.wikipedia.org/wiki/The_Apothecary_Diaries:_The_False_Imperial_Brother,wikipedia
+2027-03-25,day,0,Girls und Panzer: All-Star Tank Carnival,PC; PS5; Switch 2,Akcji,0,0,https://en.wikipedia.org/wiki/Girls_und_Panzer#Games,wikipedia
 2027-03-25,day,0,ReVamp,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/revamp/z471f6,gry-online
+2027-03-25,day,0,Sentimental Graffiti Re,PS5; Switch,Dating sim,0,0,https://en.wikipedia.org/wiki/Sentimental_Graffiti_Re,wikipedia
+2027-03-25,day,0,Super Battle Golf,PS5; XSX; Switch 2,Sports (golf),0,0,https://en.wikipedia.org/wiki/Super_Battle_Golf,wikipedia
 2027-03,month,0,Forge of the Fae,PC,RPG,0,0,https://www.gry-online.pl/gry/forge-of-the-fae/zc6b2b,gry-online
 2027-03,month,0,God Save Birmingham,PC,Akcji,1,0,https://www.gry-online.pl/gry/god-save-birmingham/z26ab9,gry-online
 2027-03,month,0,Into the Dead: Our Darkest Days,PC; PS5; XSX; Switch 2,Akcji,0,0,https://www.gry-online.pl/gry/into-the-dead-our-darkest-days/zd6502,gry-online
@@ -224,6 +277,10 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2027-04-07,day,0,Exodus,PC; PS5; XSX,RPG,0,0,https://www.gry-online.pl/gry/exodus-1/z3684a,gry-online
 2027-04-08,day,0,Final Fantasy VII Revelation,PC; PS5; XSX; Switch 2,RPG,0,0,https://www.gry-online.pl/gry/final-fantasy-vii-revelation/zc6c12,gry-online
 2027-04-20,day,0,Stronghold 4,PC,Strategiczne,1,0,https://www.gry-online.pl/gry/stronghold-4/z47328,gry-online
+2027-04-22,day,0,Kitaria Fables 2,PC; PS5; XSX; Switch 2,RPG,0,0,https://en.wikipedia.org/wiki/Kitaria_Fables,wikipedia
+2027-04-22,day,0,Lufia I & II: The Sinistrals Saga,PC; PS5; Switch 2; Switch,RPG,0,0,https://en.wikipedia.org/wiki/Lufia,wikipedia
+2027-04-22,day,0,Melty Blood: Twi-Lumina,PC; PS5; PS4; XONE; Switch 2; Switch,Bijatyki,0,0,https://en.wikipedia.org/wiki/Melty_Blood:_Twi-Lumina,wikipedia
+2027-04-27,day,0,Magical Girl Taboo Village,PC; macOS,Powieść wizualna,0,0,https://en.wikipedia.org/wiki/Magical_Girl_Witch_Trials,wikipedia
 2027-04-27,day,0,Mariachi Legends,PC; PS5; XSX; Switch,Akcji,0,0,https://www.gry-online.pl/gry/mariachi-legends/z668a7,gry-online
 2027-04-27,day,0,Pony Island 2: Panda Circus,PC,Logiczne,0,0,https://www.gry-online.pl/gry/pony-island-2-panda-circus/z9688c,gry-online
 2027-04,month,1,Awaken: Astral Blade,PS4,Akcji,0,0,https://www.gry-online.pl/gry/awaken-astral-blade/zb696f,gry-online
@@ -238,6 +295,7 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2027-04,month,1,Vampire Crawlers: The Turbo Wildcard from Vampire Survivors,iOS; Android,RPG,0,0,https://www.gry-online.pl/gry/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors/z57077,gry-online
 2027-04,month,1,Viking City Builder,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/viking-city-builder/z06550,gry-online
 2027-04,month,0,We Grew Up in War,PC,Przygodowe,0,0,https://www.gry-online.pl/gry/we-grew-up-in-war/zb6e97,gry-online
+2027-05-13,day,0,The Eminence in Shadow: Phantom Echoes,PC; PS5; Switch 2,Akcji,0,0,https://en.wikipedia.org/wiki/The_Eminence_in_Shadow,wikipedia
 2027-05-20,day,0,God of War: Laufey,PS5,Akcji,0,0,https://www.gry-online.pl/gry/god-of-war-laufey/zd7303,gry-online
 2027-05-20,day,0,Persona 4 Revival,Switch 2,RPG,0,0,https://www.gry-online.pl/gry/persona-4-revival/zf6e22,gry-online
 2027-05,month,1,A Rat's Quest: The Way Back Home,PS5; XSX; Switch,Akcji,0,0,https://www.gry-online.pl/gry/a-rats-quest-the-way-back-home/z65881,gry-online
