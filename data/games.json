@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-10T07:14:57+01:00",
- "date_from": "2026-11-26",
+ "updated_at": "2026-12-13T07:13:33+01:00",
+ "date_from": "2026-11-29",
  "date_to": "2027-05-31",
- "count": 339,
+ "count": 352,
  "platforms": [
   {
    "id": "pc",
@@ -22,10 +22,10 @@
   }
  ],
  "counts_by_platform": {
-  "pc": 243,
-  "playstation": 136,
-  "xbox": 106,
-  "switch": 126
+  "pc": 254,
+  "playstation": 144,
+  "xbox": 111,
+  "switch": 130
  },
  "stale": true,
  "sources": [
@@ -40,195 +40,10 @@
    "id": "wikipedia",
    "name": "Wikipedia – listy premier z danego roku",
    "ok": true,
-   "updated_at": "2026-12-10T07:14:57+01:00"
+   "updated_at": "2026-12-13T07:13:33+01:00"
   }
  ],
  "games": [
-  {
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Appulse",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Pinball",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Appulse_(video_game)",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Azur Promilia (AS)",
-   "platforms": [
-    "PC",
-    "iOS",
-    "Android"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Azur_Lane",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Expelled from Paradise: The Stellar Angel",
-   "platforms": [
-    "PC",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "switch"
-   ],
-   "genre": "Powieść wizualna",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Expelled_from_Paradise",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Hello Kitty and Friends: Freeze Tag Party",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Hello_Kitty_and_Friends:_Freeze_Tag_Party",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Machine Party",
-   "platforms": [
-    "PS5",
-    "XSX",
-    "Switch"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Towarzyskie",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Station to Station",
-   "platforms": [
-    "PS5",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "The Spectrum Retreat Redux",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Logiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-27",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "GRIME II",
-   "platforms": [
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-27",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "MR. ELEVATOR",
-   "platforms": [
-    "PS5"
-   ],
-   "platform_ids": [
-    "playstation"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-28",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Am I Nima",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Horror",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Am_I_Nima",
-   "source": "wikipedia"
-  },
   {
    "date": "2026-11-29",
    "date_precision": "day",
@@ -1361,6 +1176,24 @@
    "date": "2026-12-09",
    "date_precision": "day",
    "estimated": false,
+   "title": "A Wasteland Full of Cats",
+   "platforms": [
+    "PC",
+    "Linux"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
    "title": "A-Train 9 Prime Line",
    "platforms": [
     "PC"
@@ -1445,6 +1278,23 @@
    "date": "2026-12-09",
    "date_precision": "day",
    "estimated": false,
+   "title": "Lost & Found: A This Bed We Made Story",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Mad Games Tycoon 2",
    "platforms": [
     "XSX"
@@ -1491,6 +1341,23 @@
    "recent": true,
    "url": "https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Quest Quest",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-09",
@@ -1697,9 +1564,46 @@
    ],
    "genre": "Zręcznościowe",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/10-million-pixels/zb7578",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Aeruta",
+   "platforms": [
+    "PS5",
+    "PS4",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Angelian Trigger",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Shoot 'em up",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-10",
@@ -1716,7 +1620,7 @@
    ],
    "genre": "Symulacje",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Arctic_Eggs",
    "source": "wikipedia"
   },
@@ -1739,7 +1643,7 @@
    ],
    "genre": "Akcji",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/attack-on-titan-3/z07315",
    "source": "gry-online"
   },
@@ -1756,7 +1660,7 @@
    ],
    "genre": "Strategiczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/basileia/z375c4",
    "source": "gry-online"
   },
@@ -1773,7 +1677,7 @@
    ],
    "genre": "Strategiczne",
    "early_access": true,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/citystate-metropolis/z46fa7",
    "source": "gry-online"
   },
@@ -1790,7 +1694,7 @@
    ],
    "genre": "Symulacje",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/meltdown-crew/z175b3",
    "source": "gry-online"
   },
@@ -1807,7 +1711,7 @@
    ],
    "genre": "RPG",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Mercenaries_Saga_Chronicles",
    "source": "wikipedia"
   },
@@ -1830,7 +1734,7 @@
    ],
    "genre": "Brawler",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Ninja_Baseball_Bat_Man",
    "source": "wikipedia"
   },
@@ -1848,7 +1752,7 @@
    ],
    "genre": "Logiczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Picross_S",
    "source": "wikipedia"
   },
@@ -1867,7 +1771,7 @@
    ],
    "genre": "Symulacje",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/plane-mechanic-simulator/z65386",
    "source": "gry-online"
   },
@@ -1887,7 +1791,7 @@
    ],
    "genre": "Przygodowe",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562",
    "source": "gry-online"
   },
@@ -1904,9 +1808,26 @@
    ],
    "genre": "Akcji",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/ravenswatch/z263c6",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Ravenswatch - Nintendo Switch 2 Edition",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-10",
@@ -1921,9 +1842,29 @@
    ],
    "genre": "Symulacje",
    "early_access": true,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/schedule-i/z46cc8",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Shikhondo: Blue Pieta",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "Bullet hell",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-10",
@@ -1942,9 +1883,26 @@
    ],
    "genre": "Towarzyskie",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/stage-tour/zf75b1",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Sugar Lies",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Powieść wizualna",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-10",
@@ -1964,8 +1922,8 @@
    ],
    "genre": "-N",
    "early_access": false,
-   "recent": false,
-   "url": "#cite_note-1242",
+   "recent": true,
+   "url": "#cite_note-1247",
    "source": "wikipedia"
   },
   {
@@ -1981,9 +1939,26 @@
    ],
    "genre": "Strategiczne",
    "early_access": true,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/supercitycon/z275c3",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Tinker Islands",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-11",
@@ -2007,7 +1982,7 @@
    ],
    "genre": "Akcji",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/hollow-knight-silksong-sea-of-sorrow/z375a6",
    "source": "gry-online"
   },
@@ -2026,7 +2001,7 @@
    ],
    "genre": "Przygodowe",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/i-am-jesus-christ/ze7214",
    "source": "gry-online"
   },
@@ -2047,7 +2022,7 @@
    ],
    "genre": "RPG",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/path-of-exile-2/z759d5",
    "source": "gry-online"
   },
@@ -2090,6 +2065,42 @@
    "recent": false,
    "url": "https://www.gry-online.pl/gry/frostpunk-2-the-surge/z27524",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Lumines Arise",
+   "platforms": [
+    "Quest"
+   ],
+   "platform_ids": [],
+   "genre": "Muzyczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Lumines_Arise",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Silver Palace",
+   "platforms": [
+    "PC",
+    "PS5",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Silver_Palace",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-14",
@@ -2389,7 +2400,7 @@
    "genre": "-N",
    "early_access": false,
    "recent": false,
-   "url": "#cite_note-1264",
+   "url": "#cite_note-1270",
    "source": "wikipedia"
   },
   {
@@ -2898,6 +2909,27 @@
    "early_access": false,
    "recent": false,
    "url": "https://en.wikipedia.org/wiki/Titan_Quest_II",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-01-20",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Storyteller: Special Edition",
+   "platforms": [
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Storyteller_(video_game)",
    "source": "wikipedia"
   },
   {
@@ -3820,6 +3852,23 @@
    "date": "2027-02-16",
    "date_precision": "day",
    "estimated": false,
+   "title": "Witchfire",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strzelanki",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Witchfire",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-02-16",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Yu-Gi-Oh! Tag Force GX",
    "platforms": [
     "PC",
@@ -4239,6 +4288,23 @@
    "date": "2027-03-04",
    "date_precision": "day",
    "estimated": false,
+   "title": "Windblown",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Windblown",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-04",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Wo Long 2: Wings of Ember",
    "platforms": [
     "PC",
@@ -4278,6 +4344,27 @@
    "recent": false,
    "url": "https://www.gry-online.pl/gry/gundam-rogue-orbit/ze733a",
    "source": "gry-online"
+  },
+  {
+   "date": "2027-03-08",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Clutch",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Clutch_(video_game)",
+   "source": "wikipedia"
   },
   {
    "date": "2027-03-09",
@@ -4434,6 +4521,23 @@
    "source": "wikipedia"
   },
   {
+   "date": "2027-03-16",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Humankind 2",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Strategiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Humankind_2",
+   "source": "wikipedia"
+  },
+  {
    "date": "2027-03-18",
    "date_precision": "day",
    "estimated": false,
@@ -4487,6 +4591,46 @@
    "early_access": false,
    "recent": false,
    "url": "https://en.wikipedia.org/wiki/The_Apothecary_Diaries:_The_False_Imperial_Brother",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The Duskbloods",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/The_Duskbloods",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-19",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Resident Evil Requiem: Echoes of Spencer",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Horror",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Resident_Evil_Requiem",
    "source": "wikipedia"
   },
   {
@@ -5225,6 +5369,29 @@
    "source": "gry-online"
   },
   {
+   "date": "2027-04-02",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Spyro: A Realm Beyond",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Spyro:_A_Realm_Beyond",
+   "source": "wikipedia"
+  },
+  {
    "date": "2027-04-07",
    "date_precision": "day",
    "estimated": false,
@@ -5359,6 +5526,29 @@
    "date": "2027-04-27",
    "date_precision": "day",
    "estimated": false,
+   "title": "Injustice 3",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Bijatyki",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Injustice_3",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-04-27",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Magical Girl Taboo Village",
    "platforms": [
     "PC",
@@ -5412,6 +5602,29 @@
    "recent": false,
    "url": "https://www.gry-online.pl/gry/pony-island-2-panda-circus/z9688c",
    "source": "gry-online"
+  },
+  {
+   "date": "2027-04-29",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Lords of the Fallen II",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Lords_of_the_Fallen_II",
+   "source": "wikipedia"
   },
   {
    "date": "2027-04",
@@ -5679,6 +5892,46 @@
    "recent": false,
    "url": "https://www.gry-online.pl/gry/persona-4-revival/zf6e22",
    "source": "gry-online"
+  },
+  {
+   "date": "2027-05-27",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Back 4 Blood 2",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "Strzelanki",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Back_4_Blood_2",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-05-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Sword & Fairy: The Twin Blades",
+   "platforms": [
+    "PC",
+    "PS5"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Sword_and_Fairy_4#Remake",
+   "source": "wikipedia"
   },
   {
    "date": "2027-05",
