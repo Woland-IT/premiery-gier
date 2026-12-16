@@ -1,12 +1,4 @@
 date,date_precision,estimated,title,platforms,genre,early_access,recent,url,source
-2026-11-29,day,0,Senran Kagura: Shinovi NEXUS,iOS; Android,RPG,0,1,https://en.wikipedia.org/wiki/Senran_Kagura#Senran_Kagura:_Shinovi_NEXUS,wikipedia
-2026-11-30,day,0,GrimKeep,PC; PS5; macOS,Budowanie talii,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-11-30,day,0,Hakoniwa Electric,PC,Logiczne,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-12-01,day,0,Book Nook,PC,Przygodowe,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-12-01,day,0,CaTHaRSiS: The last of atelier,PC,Przygodowe,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-12-01,day,0,Hela: of Mice and Magic,PC; PS5; XSX; Switch 2,Przygodowe,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-12-01,day,0,Oh Demon! Fix My TV,PS5,Przygodowe,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
-2026-12-01,day,0,PixelHeroScramble Plus,PC; Switch,Tower defense,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
 2026-12-02,day,0,Akiba Lost,XSX; XONE,Interactive film,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
 2026-12-02,day,0,Blind Descent,PC,Survival,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
 2026-12-02,day,0,Luma Island,PS5; XSX,Symulacje,0,1,https://en.wikipedia.org/wiki/Luma_Island,wikipedia
@@ -104,22 +96,23 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2026-12-11,day,0,Hollow Knight: Silksong - Sea of Sorrow,PC; PS5; PS4; XSX; XONE; Switch 2; Switch,Akcji,0,1,https://www.gry-online.pl/gry/hollow-knight-silksong-sea-of-sorrow/z375a6,gry-online
 2026-12-11,day,0,I Am Jesus Christ,PS5; XSX,Przygodowe,0,1,https://www.gry-online.pl/gry/i-am-jesus-christ/ze7214,gry-online
 2026-12-11,day,0,Path of Exile 2,PC; PS5; XSX,RPG,0,1,https://www.gry-online.pl/gry/path-of-exile-2/z759d5,gry-online
-2026-12-14,day,0,Dome Keeper,PS5; Switch,Akcji,0,0,https://www.gry-online.pl/gry/dome-keeper/z3648a,gry-online
-2026-12-14,day,0,Frostpunk 2: The Surge,PC; PS5; XSX,Strategiczne,0,0,https://www.gry-online.pl/gry/frostpunk-2-the-surge/z27524,gry-online
-2026-12-14,day,0,Lumines Arise,Quest,Muzyczne,0,0,https://en.wikipedia.org/wiki/Lumines_Arise,wikipedia
-2026-12-14,day,0,Silver Palace,PC; PS5; iOS; Android,RPG,0,0,https://en.wikipedia.org/wiki/Silver_Palace,wikipedia
-2026-12-14,day,0,The Tram,PC,Symulacje,1,0,https://www.gry-online.pl/gry/the-tram/z7758c,gry-online
-2026-12-15,day,0,Commandos: Origins,Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/commandos-origins/z45ee5,gry-online
-2026-12-15,day,0,Commandos: Origins - No Man Left Behind,Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/commandos-origins-no-man-left-behind/zf7242,gry-online
-2026-12-15,day,0,Commandos: Origins - Shadows over Crete,Switch 2,Strategiczne,0,0,https://www.gry-online.pl/gry/commandos-origins-shadows-over-crete/z47049,gry-online
-2026-12-15,day,0,Commandos: Origins Deluxe Edition,Switch 2,RTS,0,0,https://en.wikipedia.org/wiki/Commandos:_Origins,wikipedia
-2026-12-15,day,0,Defilade,PC,Strategiczne,0,0,https://www.gry-online.pl/gry/defilade/z97468,gry-online
-2026-12-15,day,0,Elements Destiny,Switch,RPG,0,0,https://www.gry-online.pl/gry/elements-destiny/z675b8,gry-online
-2026-12-15,day,0,Hubert,PS5,Przygodowe,0,0,https://en.wikipedia.org/wiki/Hubert_(video_game),wikipedia
-2026-12-15,day,0,Sanitarium Enhanced,PC; PS5; PS4; XSX,Przygodowe,0,0,https://www.gry-online.pl/gry/sanitarium-enhanced/z575d5,gry-online
-2026-12-15,day,0,Star Wars: The Old Republic – Masters of the Force,PC; macOS,MMO,0,0,https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic#Masters_of_the_Force,wikipedia
-2026-12-15,day,0,Szkeletal: Ziemniaczkowy głód estrogenowego Drakula,PC,Akcji,0,0,https://www.gry-online.pl/gry/szkeletal-ziemniaczkowy-glod-estrogenowego-drakula/z475c5,gry-online
-2026-12-15,day,0,Yooka-Laylee and the Impossible Lair: Definitive Edition,PC; PS5; Switch 2,Zręcznościowe,0,0,https://en.wikipedia.org/wiki/Yooka-Laylee_and_the_Impossible_Lair,wikipedia
+2026-12-14,day,0,Dome Keeper,PS5; Switch,Akcji,0,1,https://www.gry-online.pl/gry/dome-keeper/z3648a,gry-online
+2026-12-14,day,0,Frostpunk 2: The Surge,PC; PS5; XSX,Strategiczne,0,1,https://www.gry-online.pl/gry/frostpunk-2-the-surge/z27524,gry-online
+2026-12-14,day,0,Lumines Arise,Quest,Muzyczne,0,1,https://en.wikipedia.org/wiki/Lumines_Arise,wikipedia
+2026-12-14,day,0,Silver Palace,PC; PS5; iOS; Android,RPG,0,1,https://en.wikipedia.org/wiki/Silver_Palace,wikipedia
+2026-12-14,day,0,Stardust: Wish of Witch,PS5; Switch 2,RPG,0,1,https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026,wikipedia
+2026-12-14,day,0,The Tram,PC,Symulacje,1,1,https://www.gry-online.pl/gry/the-tram/z7758c,gry-online
+2026-12-15,day,0,Commandos: Origins,Switch 2,Strategiczne,0,1,https://www.gry-online.pl/gry/commandos-origins/z45ee5,gry-online
+2026-12-15,day,0,Commandos: Origins - No Man Left Behind,Switch 2,Strategiczne,0,1,https://www.gry-online.pl/gry/commandos-origins-no-man-left-behind/zf7242,gry-online
+2026-12-15,day,0,Commandos: Origins - Shadows over Crete,Switch 2,Strategiczne,0,1,https://www.gry-online.pl/gry/commandos-origins-shadows-over-crete/z47049,gry-online
+2026-12-15,day,0,Commandos: Origins Deluxe Edition,Switch 2,RTS,0,1,https://en.wikipedia.org/wiki/Commandos:_Origins,wikipedia
+2026-12-15,day,0,Defilade,PC,Strategiczne,0,1,https://www.gry-online.pl/gry/defilade/z97468,gry-online
+2026-12-15,day,0,Elements Destiny,Switch,RPG,0,1,https://www.gry-online.pl/gry/elements-destiny/z675b8,gry-online
+2026-12-15,day,0,Hubert,PS5,Przygodowe,0,1,https://en.wikipedia.org/wiki/Hubert_(video_game),wikipedia
+2026-12-15,day,0,Sanitarium Enhanced,PC; PS5; PS4; XSX,Przygodowe,0,1,https://www.gry-online.pl/gry/sanitarium-enhanced/z575d5,gry-online
+2026-12-15,day,0,Star Wars: The Old Republic – Masters of the Force,PC; macOS,MMO,0,1,https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic#Masters_of_the_Force,wikipedia
+2026-12-15,day,0,Szkeletal: Ziemniaczkowy głód estrogenowego Drakula,PC,Akcji,0,1,https://www.gry-online.pl/gry/szkeletal-ziemniaczkowy-glod-estrogenowego-drakula/z475c5,gry-online
+2026-12-15,day,0,Yooka-Laylee and the Impossible Lair: Definitive Edition,PC; PS5; Switch 2,Zręcznościowe,0,1,https://en.wikipedia.org/wiki/Yooka-Laylee_and_the_Impossible_Lair,wikipedia
 2026-12-16,day,0,There Are No Ghosts at the Grand,PC,Akcji,1,0,https://www.gry-online.pl/gry/there-are-no-ghosts-at-the-grand/z16ef0,gry-online
 2026-12-17,day,0,Ao Oni 2,,,0,0,https://en.wikipedia.org/wiki/Ao_Oni,wikipedia
 2026-12-17,day,0,Ao Oni: The Horror of Blueberry Onsen Plus,PS5,Horror,0,0,https://en.wikipedia.org/wiki/Ao_Oni,wikipedia
@@ -227,6 +220,7 @@ date,date_precision,estimated,title,platforms,genre,early_access,recent,url,sour
 2027-03-04,day,0,Wo Long 2: Wings of Ember,PC; PS5; XSX; Switch 2,RPG,0,0,https://www.gry-online.pl/gry/wo-long-2/z1731f,gry-online
 2027-03-05,day,0,Gundam: Rogue Orbit,PC; PS5; XSX,Akcji,0,0,https://www.gry-online.pl/gry/gundam-rogue-orbit/ze733a,gry-online
 2027-03-08,day,0,Clutch,PC; PS5; XSX,Akcji,0,0,https://en.wikipedia.org/wiki/Clutch_(video_game),wikipedia
+2027-03-09,day,0,Aliens: Fireteam Elite 2,Switch 2,TPS,0,0,https://en.wikipedia.org/wiki/Aliens:_Fireteam_Elite_2,wikipedia
 2027-03-09,day,0,Grave Seasons,PC; PS5; XSX; Switch,Przygodowe,0,0,https://www.gry-online.pl/gry/grave-seasons/z2725d,gry-online
 2027-03-10,day,0,Shadow of the Road,PC,RPG,0,0,https://www.gry-online.pl/gry/shadow-of-the-road/z36ac9,gry-online
 2027-03-10,day,0,Trainwatch,PC,Przygodowe,0,0,https://www.gry-online.pl/gry/trainwatch/zf74c1,gry-online

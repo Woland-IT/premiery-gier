@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-13T07:13:33+01:00",
- "date_from": "2026-11-29",
+ "updated_at": "2026-12-16T07:11:01+01:00",
+ "date_from": "2026-12-02",
  "date_to": "2027-05-31",
- "count": 352,
+ "count": 346,
  "platforms": [
   {
    "id": "pc",
@@ -22,9 +22,9 @@
   }
  ],
  "counts_by_platform": {
-  "pc": 254,
-  "playstation": 144,
-  "xbox": 111,
+  "pc": 248,
+  "playstation": 142,
+  "xbox": 110,
   "switch": 130
  },
  "stale": true,
@@ -40,156 +40,10 @@
    "id": "wikipedia",
    "name": "Wikipedia – listy premier z danego roku",
    "ok": true,
-   "updated_at": "2026-12-13T07:13:33+01:00"
+   "updated_at": "2026-12-16T07:11:01+01:00"
   }
  ],
  "games": [
-  {
-   "date": "2026-11-29",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Senran Kagura: Shinovi NEXUS",
-   "platforms": [
-    "iOS",
-    "Android"
-   ],
-   "platform_ids": [],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Senran_Kagura#Senran_Kagura:_Shinovi_NEXUS",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-30",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "GrimKeep",
-   "platforms": [
-    "PC",
-    "PS5",
-    "macOS"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation"
-   ],
-   "genre": "Budowanie talii",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-11-30",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Hakoniwa Electric",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Logiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-01",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Book Nook",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-01",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "CaTHaRSiS: The last of atelier",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-01",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Hela: of Mice and Magic",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-01",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Oh Demon! Fix My TV",
-   "platforms": [
-    "PS5"
-   ],
-   "platform_ids": [
-    "playstation"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-01",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "PixelHeroScramble Plus",
-   "platforms": [
-    "PC",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "switch"
-   ],
-   "genre": "Tower defense",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
   {
    "date": "2026-12-02",
    "date_precision": "day",
@@ -2041,7 +1895,7 @@
    ],
    "genre": "Akcji",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/dome-keeper/z3648a",
    "source": "gry-online"
   },
@@ -2062,7 +1916,7 @@
    ],
    "genre": "Strategiczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/frostpunk-2-the-surge/z27524",
    "source": "gry-online"
   },
@@ -2077,7 +1931,7 @@
    "platform_ids": [],
    "genre": "Muzyczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Lumines_Arise",
    "source": "wikipedia"
   },
@@ -2098,8 +1952,27 @@
    ],
    "genre": "RPG",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Silver_Palace",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Stardust: Wish of Witch",
+   "platforms": [
+    "PS5",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
    "source": "wikipedia"
   },
   {
@@ -2115,7 +1988,7 @@
    ],
    "genre": "Symulacje",
    "early_access": true,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/the-tram/z7758c",
    "source": "gry-online"
   },
@@ -2132,7 +2005,7 @@
    ],
    "genre": "Strategiczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/commandos-origins/z45ee5",
    "source": "gry-online"
   },
@@ -2149,7 +2022,7 @@
    ],
    "genre": "Strategiczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/commandos-origins-no-man-left-behind/zf7242",
    "source": "gry-online"
   },
@@ -2166,7 +2039,7 @@
    ],
    "genre": "Strategiczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/commandos-origins-shadows-over-crete/z47049",
    "source": "gry-online"
   },
@@ -2183,7 +2056,7 @@
    ],
    "genre": "RTS",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Commandos:_Origins",
    "source": "wikipedia"
   },
@@ -2200,7 +2073,7 @@
    ],
    "genre": "Strategiczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/defilade/z97468",
    "source": "gry-online"
   },
@@ -2217,7 +2090,7 @@
    ],
    "genre": "RPG",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/elements-destiny/z675b8",
    "source": "gry-online"
   },
@@ -2234,7 +2107,7 @@
    ],
    "genre": "Przygodowe",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Hubert_(video_game)",
    "source": "wikipedia"
   },
@@ -2256,7 +2129,7 @@
    ],
    "genre": "Przygodowe",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/sanitarium-enhanced/z575d5",
    "source": "gry-online"
   },
@@ -2274,7 +2147,7 @@
    ],
    "genre": "MMO",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic#Masters_of_the_Force",
    "source": "wikipedia"
   },
@@ -2291,7 +2164,7 @@
    ],
    "genre": "Akcji",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/szkeletal-ziemniaczkowy-glod-estrogenowego-drakula/z475c5",
    "source": "gry-online"
   },
@@ -2312,7 +2185,7 @@
    ],
    "genre": "Zręcznościowe",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Yooka-Laylee_and_the_Impossible_Lair",
    "source": "wikipedia"
   },
@@ -4364,6 +4237,23 @@
    "early_access": false,
    "recent": false,
    "url": "https://en.wikipedia.org/wiki/Clutch_(video_game)",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-09",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Aliens: Fireteam Elite 2",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "TPS",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Aliens:_Fireteam_Elite_2",
    "source": "wikipedia"
   },
   {
