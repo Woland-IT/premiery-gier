@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T07:11:01+01:00",
- "date_from": "2026-12-02",
+ "updated_at": "2026-12-19T12:29:33+01:00",
+ "date_from": "2026-12-05",
  "date_to": "2027-05-31",
- "count": 346,
+ "count": 338,
  "platforms": [
   {
    "id": "pc",
@@ -22,10 +22,10 @@
   }
  ],
  "counts_by_platform": {
-  "pc": 248,
-  "playstation": 142,
-  "xbox": 110,
-  "switch": 130
+  "pc": 242,
+  "playstation": 138,
+  "xbox": 102,
+  "switch": 126
  },
  "stale": true,
  "sources": [
@@ -40,586 +40,10 @@
    "id": "wikipedia",
    "name": "Wikipedia – listy premier z danego roku",
    "ok": true,
-   "updated_at": "2026-12-16T07:11:01+01:00"
+   "updated_at": "2026-12-19T12:29:33+01:00"
   }
  ],
  "games": [
-  {
-   "date": "2026-12-02",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Akiba Lost",
-   "platforms": [
-    "XSX",
-    "XONE"
-   ],
-   "platform_ids": [
-    "xbox"
-   ],
-   "genre": "Interactive film",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-02",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Blind Descent",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Survival",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-02",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Luma Island",
-   "platforms": [
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Luma_Island",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-02",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "My Hero Ultra Rumble Mobile",
-   "platforms": [
-    "iOS",
-    "Android"
-   ],
-   "platform_ids": [],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/My_Hero_Ultra_Rumble",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-02",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "The Ascent Ultimate Edition",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/The_Ascent_(video_game)",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-02",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "The Great Villainess: Strategy of Lily",
-   "platforms": [
-    "PS5",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch"
-   ],
-   "genre": "TBS",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/The_Great_Villainess:_Strategy_of_Lily",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Aeterna Lucis",
-   "platforms": [
-    "PC",
-    "PS5",
-    "PS4",
-    "XSX",
-    "XONE",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Metroidvania",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Aeterna_Lucis",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Apple Crumble",
-   "platforms": [
-    "PC",
-    "Linux",
-    "macOS"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Cronos: Lazarus",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2",
-    "Linux",
-    "macOS"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Horror",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Cronos:_The_New_Dawn#Release",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Dinghai: The Ocean Pillar",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Dragon Quest Monsters: The Withered World",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Dragon_Quest_Monsters:_The_Withered_World",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Dumpster Gang",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Sandbox",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Edge of Memories",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Edge_of_Eternity_(video_game)",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Eriksholm: The Stolen Dream",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Eriksholm:_The_Stolen_Dream",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Fall Up",
-   "platforms": [
-    "PC",
-    "PS5",
-    "PS4",
-    "XSX",
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Zręcznościowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "FreeStyle football 2",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Sportowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "HUNGER",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strzelanki",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Million Depth",
-   "platforms": [
-    "Switch"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Million_Depth",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Rayman Legends Retold",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Zręcznościowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Rayman_Legends_Retold",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "SOMBRAS: negative frames",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "The Dark Queen of Mortholme",
-   "platforms": [
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Thief: The Dark Project Remastered",
-   "platforms": [
-    "PC",
-    "PS5",
-    "PS4",
-    "XSX",
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Stealth",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Thief:_The_Dark_Project_Remastered",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "THYSIASTERY",
-   "platforms": [
-    "PS5",
-    "PS4",
-    "XSX",
-    "XONE",
-    "Switch"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Dungeon crawl",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Waltz and Jam",
-   "platforms": [
-    "PC",
-    "PS5",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Warhammer 40,000: Dawn of War IV",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "RTS",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_IV",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3_%E2%80%93_Nintendo_Switch_2_Edition",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-03",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Zero Hour",
-   "platforms": [
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Strzelanki",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Zero_Hour_(video_game)",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Monster Hunter Wilds",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Monster_Hunter_Wilds",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Petit Planet",
-   "platforms": [
-    "PC",
-    "iOS",
-    "Android"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Petit_Planet",
-   "source": "wikipedia"
-  },
   {
    "date": "2026-12-05",
    "date_precision": "day",
@@ -1297,10 +721,12 @@
    "estimated": false,
    "title": "There Are No Ghosts at the Grand",
    "platforms": [
-    "PC"
+    "PC",
+    "XSX"
    ],
    "platform_ids": [
-    "pc"
+    "pc",
+    "xbox"
    ],
    "genre": "Symulacje",
    "early_access": false,
@@ -1777,7 +1203,7 @@
    "genre": "-N",
    "early_access": false,
    "recent": true,
-   "url": "#cite_note-1247",
+   "url": "#cite_note-1249",
    "source": "wikipedia"
   },
   {
@@ -1979,6 +1405,23 @@
    "date": "2026-12-14",
    "date_precision": "day",
    "estimated": false,
+   "title": "The Invincible",
+   "platforms": [
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/The_Invincible_(video_game)",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "estimated": false,
    "title": "The Tram",
    "platforms": [
     "PC"
@@ -2064,6 +1507,23 @@
    "date": "2026-12-15",
    "date_precision": "day",
    "estimated": false,
+   "title": "Crushed Nuts",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Brawler",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Defilade",
    "platforms": [
     "PC"
@@ -2093,6 +1553,23 @@
    "recent": true,
    "url": "https://www.gry-online.pl/gry/elements-destiny/z675b8",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "FlatOut 4: Total Insanity VR",
+   "platforms": [
+    "PSVR"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Wyścigi",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/FlatOut_4:_Total_Insanity",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-15",
@@ -2193,6 +1670,43 @@
    "date": "2026-12-16",
    "date_precision": "day",
    "estimated": false,
+   "title": "Bokura",
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "The First Zombie",
+   "platforms": [
+    "PC",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "estimated": false,
    "title": "There Are No Ghosts at the Grand",
    "platforms": [
     "PC"
@@ -2202,9 +1716,25 @@
    ],
    "genre": "Akcji",
    "early_access": true,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/there-are-no-ghosts-at-the-grand/z16ef0",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-17",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Ame no Chi Hare Onna",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "Casual",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12-17",
@@ -2215,7 +1745,7 @@
    "platform_ids": [],
    "genre": "",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Ao_Oni",
    "source": "wikipedia"
   },
@@ -2232,8 +1762,28 @@
    ],
    "genre": "Horror",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Ao_Oni",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-17",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dice Gambit",
+   "platforms": [
+    "PS5",
+    "PS4",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
    "source": "wikipedia"
   },
   {
@@ -2251,7 +1801,7 @@
    ],
    "genre": "RPG",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/nioh-3-bloody-insurrection/zd7598",
    "source": "gry-online"
   },
@@ -2272,8 +1822,8 @@
    ],
    "genre": "-N",
    "early_access": false,
-   "recent": false,
-   "url": "#cite_note-1270",
+   "recent": true,
+   "url": "#cite_note-1275",
    "source": "wikipedia"
   },
   {
@@ -2289,8 +1839,59 @@
    ],
    "genre": "Muzyczne",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://en.wikipedia.org/wiki/Uta_no_Prince-sama",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Iron Saga VS",
+   "platforms": [
+    "PS5"
+   ],
+   "platform_ids": [
+    "playstation"
+   ],
+   "genre": "Bijatyki",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Ravenswatch - Nintendo Switch 2 Edition",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Vampire Party",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "Towarzyskie",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/Vampire_Party",
    "source": "wikipedia"
   },
   {
@@ -3185,6 +2786,29 @@
    "date": "2027-01-28",
    "date_precision": "day",
    "estimated": false,
+   "title": "Ever After Again: A Stories Adventure",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Ever_After_Again:_A_Stories_Adventure",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-01-28",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Fate/Extra Record",
    "platforms": [
     "PC",
@@ -3665,6 +3289,23 @@
    "date": "2027-02-11",
    "date_precision": "day",
    "estimated": false,
+   "title": "Company of Heroes: Definitive Edition",
+   "platforms": [
+    "PC"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RTS",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Company_of_Heroes_(video_game)",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-02-11",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Let's Build a Dungeon",
    "platforms": [
     "PC",
@@ -3778,6 +3419,30 @@
    "early_access": false,
    "recent": false,
    "url": "https://en.wikipedia.org/wiki/Among_Us_Story:_On_Guard",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-02-18",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Monster Jam Mania",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Wyścigi",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/List_of_Monster_Jam_video_games",
    "source": "wikipedia"
   },
   {
@@ -3909,6 +3574,26 @@
    "date": "2027-02-25",
    "date_precision": "day",
    "estimated": false,
+   "title": "Storybook Series: The Liar Princess / The Cruel King",
+   "platforms": [
+    "PS5",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "Przygodowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/The_Liar_Princess_and_the_Blind_Prince",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-02-25",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Ys VIII: Lacrimosa of Dana",
    "platforms": [
     "Switch 2"
@@ -3921,6 +3606,25 @@
    "recent": false,
    "url": "https://www.gry-online.pl/gry/ys-viii-lacrimosa-of-dana/z24b9c",
    "source": "gry-online"
+  },
+  {
+   "date": "2027-02-28",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Konosuba: Prosperity to This Beloved Town!",
+   "platforms": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [
+    "pc"
+   ],
+   "genre": "RPG",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/KonoSuba#Video_games",
+   "source": "wikipedia"
   },
   {
    "date": "2027-02",
@@ -4283,6 +3987,30 @@
    "date": "2027-03-10",
    "date_precision": "day",
    "estimated": false,
+   "title": "Into the Dead: Our Darkest Days",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX",
+    "Switch 2",
+    "macOS"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Survival",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Into_the_Dead:_Our_Darkest_Days",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-10",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Shadow of the Road",
    "platforms": [
     "PC"
@@ -4448,6 +4176,24 @@
    "date": "2027-03-18",
    "date_precision": "day",
    "estimated": false,
+   "title": "Anime Rilakkuma Goyururi Chara Cross",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Logiczne",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Rilakkuma#Games",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-18",
+   "date_precision": "day",
+   "estimated": false,
    "title": "Earth Defense Force 6.2: Invaders from Another World",
    "platforms": [
     "PS5"
@@ -4548,6 +4294,27 @@
    "date": "2027-03-25",
    "date_precision": "day",
    "estimated": false,
+   "title": "Gungrave G.O.R.E: Blood Heat",
+   "platforms": [
+    "PC",
+    "PS5",
+    "XSX"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "xbox"
+   ],
+   "genre": "TPS",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Gungrave_G.O.R.E",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-25",
+   "date_precision": "day",
+   "estimated": false,
    "title": "ReVamp",
    "platforms": [
     "PC"
@@ -4578,6 +4345,27 @@
    "early_access": false,
    "recent": false,
    "url": "https://en.wikipedia.org/wiki/Sentimental_Graffiti_Re",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-25",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Sunsoft is Back! Retro Game Selection 3",
+   "platforms": [
+    "PC",
+    "PS5",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch"
+   ],
+   "genre": "-.mw-parser-output .sr-only{border:0;clip:rect(0",
+   "early_access": false,
+   "recent": false,
+   "url": "#cite_note-170",
    "source": "wikipedia"
   },
   {
@@ -5410,6 +5198,49 @@
    "early_access": false,
    "recent": false,
    "url": "https://en.wikipedia.org/wiki/Melty_Blood:_Twi-Lumina",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-04-22",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Rabi x Laby: The Forgotten Story",
+   "platforms": [
+    "Switch 2"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Akcji",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Rabi_x_Laby:_The_Forgotten_Story",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-04-23",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Mega Man: Dual Override",
+   "platforms": [
+    "PC",
+    "PS5",
+    "PS4",
+    "XSX",
+    "XONE",
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "playstation",
+    "switch",
+    "xbox"
+   ],
+   "genre": "Zręcznościowe",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/Mega_Man:_Dual_Override",
    "source": "wikipedia"
   },
   {
