@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-19T12:29:33+01:00",
- "date_from": "2026-12-05",
+ "updated_at": "2026-12-22T14:29:33+01:00",
+ "date_from": "2026-12-08",
  "date_to": "2027-05-31",
- "count": 338,
+ "count": 331,
  "platforms": [
   {
    "id": "pc",
@@ -22,10 +22,10 @@
   }
  ],
  "counts_by_platform": {
-  "pc": 242,
+  "pc": 236,
   "playstation": 138,
   "xbox": 102,
-  "switch": 126
+  "switch": 124
  },
  "stale": true,
  "sources": [
@@ -40,146 +40,10 @@
    "id": "wikipedia",
    "name": "Wikipedia – listy premier z danego roku",
    "ok": true,
-   "updated_at": "2026-12-19T12:29:33+01:00"
+   "updated_at": "2026-12-22T14:29:33+01:00"
   }
  ],
  "games": [
-  {
-   "date": "2026-12-05",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "The Regreening",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Cozy",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Coral Island",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/coral-island/z45def",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Fart Together",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Zręcznościowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/fart-together/z275b4",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Mik",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Zręcznościowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/mik/z475b6",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Mouse Work",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Towarzyskie",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Muri: Wildwoods",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Zręcznościowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/muri-wildwoods/z575b7",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Steel Wolverines: Modern Armored Combat",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": true,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/steel-wolverines-modern-armored-combat/z474a8",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Trollheim: Gnomes",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Akcji",
-   "early_access": true,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/trollheim-gnomes/z275a5",
-   "source": "gry-online"
-  },
   {
    "date": "2026-12-08",
    "date_precision": "day",
@@ -1892,6 +1756,22 @@
    "early_access": false,
    "recent": true,
    "url": "https://en.wikipedia.org/wiki/Vampire_Party",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "ReStory",
+   "platforms": [
+    "iOS",
+    "Android"
+   ],
+   "platform_ids": [],
+   "genre": "Symulacje",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/ReStory",
    "source": "wikipedia"
   },
   {
@@ -4365,7 +4245,7 @@
    "genre": "-.mw-parser-output .sr-only{border:0;clip:rect(0",
    "early_access": false,
    "recent": false,
-   "url": "#cite_note-170",
+   "url": "#cite_note-173",
    "source": "wikipedia"
   },
   {
