@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T14:29:33+01:00",
- "date_from": "2026-12-08",
+ "updated_at": "2026-12-25T14:03:23+01:00",
+ "date_from": "2026-12-11",
  "date_to": "2027-05-31",
- "count": 331,
+ "count": 277,
  "platforms": [
   {
    "id": "pc",
@@ -22,10 +22,10 @@
   }
  ],
  "counts_by_platform": {
-  "pc": 236,
-  "playstation": 138,
-  "xbox": 102,
-  "switch": 124
+  "pc": 198,
+  "playstation": 118,
+  "xbox": 83,
+  "switch": 110
  },
  "stale": true,
  "sources": [
@@ -40,1070 +40,10 @@
    "id": "wikipedia",
    "name": "Wikipedia – listy premier z danego roku",
    "ok": true,
-   "updated_at": "2026-12-22T14:29:33+01:00"
+   "updated_at": "2026-12-25T14:03:23+01:00"
   }
  ],
  "games": [
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Ancestors: The Humankind Odyssey",
-   "platforms": [
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/ancestors-the-humankind-odyssey/z74210",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Don't Fret",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/dont-fret/z075bb",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Drunken Goddess Reflux",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Logiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/drunken-goddess-reflux/z175ad",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Edenfall: Legacy of the First Wardens",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/edenfall-legacy-of-the-first-wardens/z275bd",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Elements Destiny",
-   "platforms": [
-    "PC",
-    "PS5",
-    "PS4",
-    "XSX",
-    "XONE"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/elements-destiny/z675b8",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Guns of Eschaton",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/guns-of-eschaton/z17361",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Jurassic World Evolution 3: Sanctuary Expansion",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/jurassic-world-evolution-3-sanctuary-expansion/z075b2",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Palia – Nintendo Switch 2 Edition",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Palia",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Pizza Slice",
-   "platforms": [
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/pizza-slice/z171b7",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Replaced",
-   "platforms": [
-    "Android"
-   ],
-   "platform_ids": [],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/replaced/z15fbd",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Rule of Iron: Dark Age",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/rule-of-iron-dark-age/z175bc",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Something is Wrong with the Library",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "The Planet Crafter: Magnetaris",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/the-planet-crafter-magnetaris/z275ae",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-08",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/warhammer-40000-rogue-trader-processional-of-the-damned/z77484",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "A Wasteland Full of Cats",
-   "platforms": [
-    "PC",
-    "Linux"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Logiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "A-Train 9 Prime Line",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/A-Train#A-Train_9",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Dispatch",
-   "platforms": [
-    "iOS",
-    "Android"
-   ],
-   "platform_ids": [],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/dispatch/zb6f78",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "FPV Military Kamikaze Drone Simulator",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": true,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/fpv-military-kamikaze-drone-simulator/z075c1",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "HavenCraft",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": true,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/havencraft/z175c2",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "How to Hunt",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/how-to-hunt/z475bf",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Lost & Found: A This Bed We Made Story",
-   "platforms": [
-    "PS5"
-   ],
-   "platform_ids": [
-    "playstation"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Mad Games Tycoon 2",
-   "platforms": [
-    "XSX"
-   ],
-   "platform_ids": [
-    "xbox"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/mad-games-tycoon-2/zb5c0c",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "MAR: Millions Are Rising",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/mar-millions-are-rising/zf75c0",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Professor Layton and the New World of Steam",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Quest Quest",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Riders Republic",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Sportowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/riders-republic/ze5d0e",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/star-trek-voyager-across-the-unknown-year-of-hell-dlc/z775d7",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Surviving Mars: Relaunched - Machine Utopia",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/surviving-mars-relaunched-machine-utopia/z375af",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Theatre of War: Rearmed",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/theatre-of-war-rearmed/z674e6",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "There Are No Ghosts at the Grand",
-   "platforms": [
-    "PC",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "xbox"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/There_Are_No_Ghosts_at_the_Grand",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Wartales: Knights of Fardensa",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/wartales-knights-of-fardensa/z1753b",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Winter Burrow: Below the Ice",
-   "platforms": [
-    "PC",
-    "XSX",
-    "XONE"
-   ],
-   "platform_ids": [
-    "pc",
-    "xbox"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/winter-burrow-below-the-ice/z375be",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Winter Whiskers",
-   "platforms": [
-    "PC",
-    "macOS"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Wish Upon A Llama",
-   "platforms": [
-    "PC",
-    "PS5",
-    "PS4",
-    "XSX",
-    "XONE",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/wish-upon-a-llama/ze75b0",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-09",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Wonderfall",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "10 Million Pixels",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Zręcznościowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/10-million-pixels/zb7578",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Aeruta",
-   "platforms": [
-    "PS5",
-    "PS4",
-    "Switch"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Angelian Trigger",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Shoot 'em up",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Arctic Eggs",
-   "platforms": [
-    "PS5",
-    "Switch"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Arctic_Eggs",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Attack on Titan 3",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/attack-on-titan-3/z07315",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Basileia",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/basileia/z375c4",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Citystate Metropolis",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": true,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/citystate-metropolis/z46fa7",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Meltdown Crew",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/meltdown-crew/z175b3",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Mercenaries Grace",
-   "platforms": [
-    "Switch"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "RPG",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Mercenaries_Saga_Chronicles",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Ninja Baseball League-Man: Bases Loaded",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX",
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch",
-    "xbox"
-   ],
-   "genre": "Brawler",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Ninja_Baseball_Bat_Man",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Picross S Climax",
-   "platforms": [
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Logiczne",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/Picross_S",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Plane Mechanic Simulator",
-   "platforms": [
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Symulacje",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/plane-mechanic-simulator/z65386",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Professor Layton and the New World of Steam",
-   "platforms": [
-    "PS5",
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/professor-layton-and-the-new-world-of-steam/z36562",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Ravenswatch",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/ravenswatch/z263c6",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Ravenswatch - Nintendo Switch 2 Edition",
-   "platforms": [
-    "Switch 2"
-   ],
-   "platform_ids": [
-    "switch"
-   ],
-   "genre": "Akcji",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Schedule I",
-   "platforms": [
-    "XSX"
-   ],
-   "platform_ids": [
-    "xbox"
-   ],
-   "genre": "Symulacje",
-   "early_access": true,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/schedule-i/z46cc8",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Shikhondo: Blue Pieta",
-   "platforms": [
-    "PS5",
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "playstation",
-    "switch"
-   ],
-   "genre": "Bullet hell",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Stage Tour",
-   "platforms": [
-    "PC",
-    "PS5",
-    "XSX"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "xbox"
-   ],
-   "genre": "Towarzyskie",
-   "early_access": false,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/stage-tour/zf75b1",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Sugar Lies",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Powieść wizualna",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Super Yanoman Collection",
-   "platforms": [
-    "PC",
-    "PS5",
-    "Switch 2",
-    "Switch"
-   ],
-   "platform_ids": [
-    "pc",
-    "playstation",
-    "switch"
-   ],
-   "genre": "-N",
-   "early_access": false,
-   "recent": true,
-   "url": "#cite_note-1249",
-   "source": "wikipedia"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "SuperCitycon",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Strategiczne",
-   "early_access": true,
-   "recent": true,
-   "url": "https://www.gry-online.pl/gry/supercitycon/z275c3",
-   "source": "gry-online"
-  },
-  {
-   "date": "2026-12-10",
-   "date_precision": "day",
-   "estimated": false,
-   "title": "Tinker Islands",
-   "platforms": [
-    "PC"
-   ],
-   "platform_ids": [
-    "pc"
-   ],
-   "genre": "Przygodowe",
-   "early_access": false,
-   "recent": true,
-   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
-   "source": "wikipedia"
-  },
   {
    "date": "2026-12-11",
    "date_precision": "day",
@@ -1687,7 +627,7 @@
    "genre": "-N",
    "early_access": false,
    "recent": true,
-   "url": "#cite_note-1275",
+   "url": "#cite_note-1279",
    "source": "wikipedia"
   },
   {
@@ -1787,9 +727,46 @@
    ],
    "genre": "Zręcznościowe",
    "early_access": false,
-   "recent": false,
+   "recent": true,
    "url": "https://www.gry-online.pl/gry/demon-turf/zc5c0d",
    "source": "gry-online"
+  },
+  {
+   "date": "2026-12-24",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Dungeon Artifact",
+   "platforms": [
+    "PS4",
+    "Switch"
+   ],
+   "platform_ids": [
+    "playstation",
+    "switch"
+   ],
+   "genre": "Budowanie talii",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2026-12-24",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "Vivid World",
+   "platforms": [
+    "Switch 2",
+    "Switch"
+   ],
+   "platform_ids": [
+    "switch"
+   ],
+   "genre": "Budowanie talii",
+   "early_access": false,
+   "recent": true,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026",
+   "source": "wikipedia"
   },
   {
    "date": "2026-12",
@@ -4245,7 +3222,7 @@
    "genre": "-.mw-parser-output .sr-only{border:0;clip:rect(0",
    "early_access": false,
    "recent": false,
-   "url": "#cite_note-173",
+   "url": "#cite_note-175",
    "source": "wikipedia"
   },
   {
@@ -4267,6 +3244,25 @@
    "early_access": false,
    "recent": false,
    "url": "https://en.wikipedia.org/wiki/Super_Battle_Golf",
+   "source": "wikipedia"
+  },
+  {
+   "date": "2027-03-25",
+   "date_precision": "day",
+   "estimated": false,
+   "title": "White Album 2 Visual Enhanced",
+   "platforms": [
+    "PC",
+    "Switch"
+   ],
+   "platform_ids": [
+    "pc",
+    "switch"
+   ],
+   "genre": "Powieść wizualna",
+   "early_access": false,
+   "recent": false,
+   "url": "https://en.wikipedia.org/wiki/White_Album_2",
    "source": "wikipedia"
   },
   {
